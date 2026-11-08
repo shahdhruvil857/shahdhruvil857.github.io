@@ -1,0 +1,16 @@
+streamlit>=1.37
+pandas>=1.5
+python-dotenv
+pydantic
+requests
+upstox-python-sdk
+matplotlib
+pyotp
+
+# Upstox automatic TOTP + PIN authentication is built in.
+# The generated access token is held only in process memory and is never stored in .env.
+
+google-genai>=1.40.0
+
+telethon>=1.41.0
+psutil>=5.9

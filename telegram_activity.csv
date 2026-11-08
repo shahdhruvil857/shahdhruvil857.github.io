@@ -1,0 +1,29 @@
+Time,MsgID,Stage,Symbol,Detail
+2026-09-29T10:46:52+05:30,,LISTENING,,Listening to Test (5350751373) | live events + poll every 5s | mode PAPER
+2026-09-29T10:47:14+05:30,,LISTENING,,Listening to Test (5350751373) | live events + poll every 5s | mode PAPER
+2026-09-29T10:47:51+05:30,265,FETCHED,,New message from Test: 🚨 NIFTY TRADE SIGNAL 🚨  BUY NIFTY 22550 PE  Entry: 46 SL: 40 T1: 51 T2: 56  CALL Strike: 22550  Action: BUY
+2026-09-29T10:47:51+05:30,265,FORMAT_MATCH,NIFTY,"NIFTY 22550 PE BUY entry 46.0 (no condition) SL 40.0 targets [51.0, 56.0] [via PARSER] | mode=PAPER"
+2026-09-29T10:47:52+05:30,265,MARKET_DATA,NIFTY,Contract NSE_FO|73886 expiry 2026-09-29 lot 65 option LTP 36.1
+2026-09-29T10:47:52+05:30,265,SENT_TO_AI,NIFTY,"Validation request for NIFTY 22550 PE (index 22597.6, option LTP 36.1, data: bot candle_state)"
+2026-09-29T10:48:02+05:30,265,AI_ERROR,NIFTY,"AI validation failed: Gemini API error: HTTP 503 on gemini-3.6-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}. Gemini service/model capacity is temporarily unavailable; retry/backoff is appropriate."
+2026-09-29T10:49:14+05:30,,LISTENING,,Listening to Test (5350751373) | live events + poll every 5s | mode PAPER
+2026-09-29T10:49:20+05:30,265,POLL,,Picked up message 265 by polling.
+2026-09-29T10:49:20+05:30,265,FETCHED,,New message from Test: 🚨 NIFTY TRADE SIGNAL 🚨  BUY NIFTY 22550 PE  Entry: 46 SL: 40 T1: 51 T2: 56  CALL Strike: 22550  Action: BUY
+2026-09-29T10:49:20+05:30,265,FORMAT_MATCH,NIFTY,"NIFTY 22550 PE BUY entry 46.0 (no condition) SL 40.0 targets [51.0, 56.0] [via PARSER] | mode=PAPER"
+2026-09-29T10:49:21+05:30,265,MARKET_DATA,NIFTY,Contract NSE_FO|73886 expiry 2026-09-29 lot 65 option LTP 35.15
+2026-09-29T10:49:21+05:30,265,SENT_TO_AI,NIFTY,"Validation request for NIFTY 22550 PE (index 22601.3, option LTP 35.15, data: bot candle_state)"
+2026-09-29T10:49:24+05:30,265,AI_RESPONSE,NIFTY,"SKIP confidence 15.0% bias SIDEWAYS (needs TAKE and >= 75%) -- Option LTP is currently 35.15, which is already well below the stop-loss level of 40.0. | The 5-minute candle data shows stale context with the last candle over 9 minutes old (561 seconds). | Underlying NIFTY has stabilized and moved sideways around 22601, lacking clear downward momentum for a PUT trade."
+2026-09-29T10:49:24+05:30,265,CONFIDENCE_REJECTED,NIFTY,"AI SKIP 15.0% (needs TAKE and >= 75%): Option LTP is currently 35.15, which is already well below the stop-loss level of 40.0.; The 5-minute candle data shows stale context with the last candle over 9 minutes old (561 seconds).; Underlying NIFTY has stabilized and moved sideways around 22601, lacking clear downward momentum for a PUT trade."
+2026-09-29T10:51:49+05:30,266,FETCHED,,New message from Test: 🚨 NIFTY TRADE SIGNAL 🚨  BUY NIFTY 22550 PE  Entry: 38 SL: 31 T1: 45 T2: 51  CALL Strike: 22550  Action: BUY
+2026-09-29T10:51:49+05:30,266,FORMAT_MATCH,NIFTY,"NIFTY 22550 PE BUY entry 38.0 (no condition) SL 31.0 targets [45.0, 51.0] [via PARSER] | mode=PAPER"
+2026-09-29T10:51:50+05:30,266,MARKET_DATA,NIFTY,Contract NSE_FO|73886 expiry 2026-09-29 lot 65 option LTP 37.2
+2026-09-29T10:51:50+05:30,266,SENT_TO_AI,NIFTY,"Validation request for NIFTY 22550 PE (index 22596.65, option LTP 37.2, data: bot candle_state)"
+2026-09-29T10:51:52+05:30,266,AI_RESPONSE,NIFTY,"TAKE confidence 68.0% bias BEARISH (needs TAKE and >= 75%) -- Underlying NIFTY is overall bearish, down 135.8 points from open and trading below EMA9 and EMA21. | Option LTP is 37.2, offering a favorable entry near the recommended 38 level. | Target T1 (45) and Stop Loss (31) provide a reasonable risk-reward ratio for intraday PUT setup."
+2026-09-29T10:51:52+05:30,266,CONFIDENCE_REJECTED,NIFTY,"AI TAKE 68.0% (needs TAKE and >= 75%): Underlying NIFTY is overall bearish, down 135.8 points from open and trading below EMA9 and EMA21.; Option LTP is 37.2, offering a favorable entry near the recommended 38 level.; Target T1 (45) and Stop Loss (31) provide a reasonable risk-reward ratio for intraday PUT setup."
+2026-09-29T10:52:14+05:30,266,POLL,,Picked up message 266 by polling.
+2026-09-29T10:52:14+05:30,266,FETCHED,,New message from Test: 🚨 NIFTY TRADE SIGNAL 🚨  BUY NIFTY 22550 PE  Entry: 38 SL: 31 T1: 45 T2: 51  CALL Strike: 22550  Action: BUY
+2026-09-29T10:52:14+05:30,266,FORMAT_MATCH,NIFTY,"NIFTY 22550 PE BUY entry 38.0 (no condition) SL 31.0 targets [45.0, 51.0] [via PARSER] | mode=PAPER"
+2026-09-29T10:52:14+05:30,266,MARKET_DATA,NIFTY,Contract NSE_FO|73886 expiry 2026-09-29 lot 65 option LTP 34.55
+2026-09-29T10:52:14+05:30,266,SENT_TO_AI,NIFTY,"Validation request for NIFTY 22550 PE (index 22605.85, option LTP 34.55, data: bot candle_state)"
+2026-09-29T10:52:19+05:30,266,AI_RESPONSE,NIFTY,"TAKE confidence 68.0% bias BEARISH (needs TAKE and >= 75%) -- Underlying Nifty is down -126.6 points from open with 5m EMA9 below EMA21, maintaining a general bearish bias. | Option LTP is currently 34.55, which is below the signal entry of 38 and above the SL of 31, providing a favorable entry price. | Data age is acceptable and option price has not crossed target T1."
+2026-09-29T10:52:19+05:30,266,CONFIDENCE_REJECTED,NIFTY,"AI TAKE 68.0% (needs TAKE and >= 75%): Underlying Nifty is down -126.6 points from open with 5m EMA9 below EMA21, maintaining a general bearish bias.; Option LTP is currently 34.55, which is below the signal entry of 38 and above the SL of 31, providing a favorable entry price.; Data age is acceptable and option price has not crossed target T1."
