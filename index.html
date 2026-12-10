@@ -455,7 +455,7 @@ function render(d){
     <div class="big" aria-hidden="true"><svg viewBox="0 0 700 322" preserveAspectRatio="none">
       <defs><linearGradient id="redFade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="322">
         <stop offset="0" style="stop-color:var(--red)"/><stop offset=".5" style="stop-color:var(--red);stop-opacity:.8"/><stop offset="1" style="stop-color:var(--dred);stop-opacity:.35"/></linearGradient></defs>
-      <text id="bigText" x="0" y="320" font-size="370" textLength="700" lengthAdjust="spacingAndGlyphs">${esc(h.bigWord)}</text>
+      <text id="bigText" x="0" y="320" font-size="370">${esc(h.bigWord)}</text>
     </svg></div>
     <div class="photo"><img alt="${esc(h.photoAlt)}" style="transform:translate(${Number(h.photoMoveX) || 0}%,${Number(h.photoMoveY) || 0}%) scale(${Number(h.photoZoom) || 1})"></div>
     <div class="shade"></div>
@@ -617,6 +617,20 @@ function themeTone(px, W, H, cutout){
   }
 }
 
+/* stretch the big word to exactly 700 units wide (Safari-safe, no textLength) */
+function fitBigWord(){
+  const t = document.getElementById("bigText");
+  if (!t) return;
+  const fit = () => {
+    t.removeAttribute("transform");
+    let w = 0;
+    try { w = t.getBBox().width; } catch (e) {}
+    if (w > 0) t.setAttribute("transform", `scale(${700 / w} 1)`);
+  };
+  fit();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+}
+
 /* ---------- hero photo: transparent cut-out is detected automatically ---------- */
 function setupPhoto(h){
   const box = document.querySelector(".photo"), img = box.querySelector("img");
@@ -741,6 +755,7 @@ function interactions(d){
 
   setupResume(d.resume);
   setupPhoto(d.hero);
+  fitBigWord();
 }
 
 /* ---------- single project page (same file, #project/slug) ---------- */
@@ -790,6 +805,7 @@ function setupRouter(d){
       if (location.hash === "#projects" && homeY) jump(homeY);
       else if (target) target.scrollIntoView({behavior: "instant"});
       else jump(homeY);
+      fitBigWord();
     }
   }
   addEventListener("hashchange", route);
