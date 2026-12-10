@@ -1,0 +1,461 @@
+{
+  "meta": {
+    "title": "Dhruvil Shah | Freelance Web Developer",
+    "description": "Freelance web developer in Ahmedabad. WordPress and Shopify websites, custom tools, dashboards and SEO."
+  },
+  "theme": {
+    "red": "#d3111b",
+    "darkRed": "#5c070b",
+    "background": "#070606"
+  },
+  "topbar": {
+    "line1": "FREELANCE DEVELOPER",
+    "line2": "WEBSITES · STORES · TOOLS",
+    "status": "TAKING NEW PROJECTS"
+  },
+  "hero": {
+    "bigWord": "PORTFOLIO",
+    "hello": "Hello, I’m",
+    "firstName": "DHRUVIL",
+    "lastName": "SHAH",
+    "role": [
+      "FREELANCE WEB",
+      "DEVELOPER"
+    ],
+    "bio": "I build websites, online stores and business tools that are quick to load and simple to run. You talk to me directly, from first call to launch.",
+    "location": "WORKING WITH CLIENTS WORLDWIDE",
+    "photo": "photo.png",
+    "photoAlt": "Dhruvil Shah",
+    "photoPosition": "center top",
+    "photoZoom": 1,
+    "photoIsCutout": "auto",
+    "badge": "Built around how your business actually works.",
+    "stats": [
+      {
+        "value": "1.5+",
+        "label": "YEARS EXPERIENCE"
+      },
+      {
+        "value": "5+",
+        "label": "CLIENT PROJECTS"
+      },
+      {
+        "value": "10",
+        "label": "WORDPRESS TEMPLATES"
+      }
+    ],
+    "photoMoveX": 0,
+    "photoMoveY": 0,
+    "photoFallback": "photo.jpg",
+    "photoTone": "auto"
+  },
+  "projects": {
+    "title": "SELECTED WORK",
+    "viewAll": "VIEW ALL PROJECTS",
+    "viewLess": "SHOW LESS",
+    "page": {
+      "back": "Back to projects",
+      "live": "VISIT LIVE SITE",
+      "overview": "ABOUT THE PROJECT",
+      "challenge": "WHAT IT NEEDED",
+      "work": "WHAT I DID",
+      "outcome": "WHAT THE CLIENT GOT",
+      "tech": "BUILT WITH",
+      "ctaTitle": "Need something like this?",
+      "ctaButton": "LET’S TALK",
+      "next": "NEXT PROJECT"
+    },
+    "items": [
+      {
+        "slug": "belcecream",
+        "name": "BELCECREAM",
+        "type": "ICE CREAM BRAND WEBSITE",
+        "summary": "A bright, playful website for an ice cream brand that wants you hungry before you finish scrolling.",
+        "image": "belcecream.jpg",
+        "liveUrl": "",
+        "facts": [
+          [
+            "Industry",
+            "Food & dessert"
+          ],
+          [
+            "Platform",
+            "WordPress"
+          ],
+          [
+            "My role",
+            "Design & development"
+          ],
+          [
+            "Type",
+            "Brand website"
+          ]
+        ],
+        "overview": "Belcecream needed a site with the same personality as the product: colourful, light and easy to browse. The scoops are the star, so the layout gives them room.",
+        "challenge": "Show the flavours and the brand story clearly, and keep it just as good on a phone, where most food browsing happens.",
+        "work": [
+          "Designed the page layouts around large product photography",
+          "Built the site on WordPress so the team can edit it",
+          "Made every section work on mobile, tablet and desktop",
+          "Tidied images and code to keep pages loading quickly"
+        ],
+        "outcome": [
+          "A website that looks like the brand, not a stock template",
+          "Content they can update themselves",
+          "A clean experience on any screen"
+        ],
+        "tech": [
+          "WORDPRESS",
+          "PHP",
+          "HTML / CSS",
+          "JAVASCRIPT"
+        ],
+        "gallery": []
+      },
+      {
+        "slug": "trusatva",
+        "name": "TRUSATVA",
+        "type": "SHOPIFY STORE SUPPORT",
+        "summary": "Ongoing care for a Shopify store selling a 24-night sleep ritual.",
+        "image": "trusatva.jpg",
+        "liveUrl": "",
+        "facts": [
+          [
+            "Industry",
+            "Wellness"
+          ],
+          [
+            "Platform",
+            "Shopify"
+          ],
+          [
+            "My role",
+            "Maintenance & support"
+          ],
+          [
+            "Type",
+            "Online store"
+          ]
+        ],
+        "overview": "Trusatva sells a guided night-time drink ritual online. I look after the store so the owners can spend their time on the product and customers.",
+        "challenge": "A live store can’t stay broken. Updates, fixes and small changes have to happen without getting in a shopper’s way.",
+        "work": [
+          "Handled routine updates and content changes",
+          "Fixed layout and theme issues as they came up",
+          "Kept an eye on speed and mobile behaviour",
+          "Made sure product and checkout pages kept working"
+        ],
+        "outcome": [
+          "A store that stays up to date",
+          "One person to message when something needs changing",
+          "More time to run the business"
+        ],
+        "tech": [
+          "SHOPIFY",
+          "LIQUID",
+          "HTML / CSS",
+          "JAVASCRIPT"
+        ],
+        "gallery": []
+      },
+      {
+        "slug": "kauffee",
+        "name": "KAUFFEE",
+        "type": "COFFEE BRAND WEBSITE",
+        "summary": "A bold, illustrated website for a coffee brand with plenty of attitude.",
+        "image": "kauffee.jpg",
+        "liveUrl": "",
+        "facts": [
+          [
+            "Industry",
+            "Food & beverage"
+          ],
+          [
+            "Platform",
+            "WordPress"
+          ],
+          [
+            "My role",
+            "Design & development"
+          ],
+          [
+            "Type",
+            "Brand website"
+          ]
+        ],
+        "overview": "Kauffee didn’t want another beige coffee site. The design leans on hand-drawn artwork, chunky type and a voice that feels like the brand talking.",
+        "challenge": "Make something loud and memorable that is still simple to read and shop around.",
+        "work": [
+          "Built a custom WordPress layout around the illustrations",
+          "Set up bold headings and clear calls to action",
+          "Adapted the artwork so it holds up on small screens",
+          "Checked performance and browser behaviour before launch"
+        ],
+        "outcome": [
+          "A look that is clearly theirs",
+          "Pages that are easy to edit",
+          "A site that works as well on phones as on desktop"
+        ],
+        "tech": [
+          "WORDPRESS",
+          "PHP",
+          "HTML / CSS",
+          "JAVASCRIPT"
+        ],
+        "gallery": []
+      }
+    ]
+  },
+  "skills": {
+    "title": "SKILLS & TOOLS",
+    "groups": [
+      {
+        "name": "WEBSITES & STORES",
+        "items": [
+          "WORDPRESS",
+          "SHOPIFY",
+          "WOOCOMMERCE",
+          "PRESTASHOP",
+          "BIGCOMMERCE"
+        ]
+      },
+      {
+        "name": "DEVELOPMENT",
+        "items": [
+          "PHP",
+          "PYTHON",
+          "JAVASCRIPT",
+          "TYPESCRIPT",
+          "VUE.JS",
+          "ANGULAR",
+          "MYSQL",
+          "REST APIs",
+          "GIT"
+        ]
+      },
+      {
+        "name": "BUSINESS TOOLS & DATA",
+        "items": [
+          "ERP",
+          "SRP",
+          "CUSTOM TOOLS",
+          "POWER BI",
+          "DASHBOARDS"
+        ]
+      },
+      {
+        "name": "GROWTH & AUTOMATION",
+        "items": [
+          "SEO",
+          "SPEED",
+          "AI TOOLS",
+          "N8N"
+        ]
+      }
+    ]
+  },
+  "process": {
+    "title": "HOW WE’LL WORK",
+    "steps": [
+      {
+        "icon": "search",
+        "title": "TALK",
+        "text": "You tell me what you need and what’s not working today."
+      },
+      {
+        "icon": "bulb",
+        "title": "PLAN",
+        "text": "I send the scope, timeline and price before starting."
+      },
+      {
+        "icon": "pen",
+        "title": "DESIGN",
+        "text": "You see the layout and ask for changes early."
+      },
+      {
+        "icon": "code",
+        "title": "BUILD",
+        "text": "I develop it and share a link so you can follow along."
+      },
+      {
+        "icon": "send",
+        "title": "LAUNCH",
+        "text": "We test, go live, and I show you how to run it."
+      }
+    ]
+  },
+  "quote": {
+    "text": "A good website should earn its keep long after launch day.",
+    "signature": "Dhruvil",
+    "footer": "GOT AN IDEA? LET’S MAKE IT WORK."
+  },
+  "about": {
+    "show": true,
+    "title": "ABOUT ME",
+    "lead": "Your website should bring you enquiries and sales, not give you extra work.",
+    "text": "I’m Dhruvil, a freelance developer from Ahmedabad. I’ve built WordPress plugins and templates, set up and maintained Shopify stores, and customised PrestaShop and BigCommerce shops. When off-the-shelf software doesn’t fit, I build the tool or report you need."
+  },
+  "experience": {
+    "show": true,
+    "title": "WHERE I’VE WORKED",
+    "items": [
+      {
+        "date": "JUL 2025 – PRESENT",
+        "company": "Freelance Web Developer",
+        "role": "Independent",
+        "points": [
+          "Delivered 5+ client projects: 10 custom WordPress templates, 2 Shopify maintenance projects, 2 Shopify sites built from scratch and 1 WordPress performance optimization.",
+          "Improved performance, responsiveness, SEO and UX with on-time delivery."
+        ]
+      },
+      {
+        "date": "JUL 2024 – JUN 2025",
+        "company": "Insignia Technolabs",
+        "role": "Web Developer",
+        "points": [
+          "Developed custom WordPress plugins and web solutions using PHP, Vue.js and JavaScript.",
+          "Built and customized BigCommerce and PrestaShop stores with third-party API integrations.",
+          "Optimized performance, resolved complex issues and collaborated across teams."
+        ]
+      },
+      {
+        "date": "DEC 2023 – JUN 2024",
+        "company": "Insignia Technolabs",
+        "role": "WordPress & E-commerce Developer Intern",
+        "points": [
+          "Developed and customized WordPress, Shopify and BigCommerce websites.",
+          "Implemented responsive UI enhancements, theme and plugin changes.",
+          "Worked with senior developers to deliver client projects."
+        ]
+      },
+      {
+        "date": "OCT 2023 – DEC 2023",
+        "company": "Radian Code & Connect",
+        "role": "Angular Developer Intern",
+        "points": [
+          "Developed responsive interfaces using Angular, TypeScript, HTML and CSS.",
+          "Integrated REST APIs and dynamic frontend functionality.",
+          "Debugged and optimized applications following Agile practices."
+        ]
+      }
+    ]
+  },
+  "services": {
+    "show": true,
+    "title": "WHAT I CAN DO FOR YOU",
+    "items": [
+      {
+        "title": "Business Websites",
+        "text": "WordPress sites that explain what you do and make it easy to get in touch."
+      },
+      {
+        "title": "Online Stores",
+        "text": "Shopify and WooCommerce shops with payments and shipping set up properly."
+      },
+      {
+        "title": "Custom Tools & ERP",
+        "text": "Internal tools and ERP features that replace messy spreadsheets and repeat work."
+      },
+      {
+        "title": "Power BI Dashboards",
+        "text": "Your sales and operations numbers in one clear view."
+      },
+      {
+        "title": "SEO & Speed",
+        "text": "Faster pages and sound on-page SEO so people can find you."
+      },
+      {
+        "title": "Care & Fixes",
+        "text": "Updates, backups, security and quick fixes after launch."
+      }
+    ]
+  },
+  "whyHire": {
+    "show": true,
+    "title": "WHY WORK WITH ME",
+    "items": [
+      {
+        "title": "Direct Contact",
+        "text": "You speak to the person doing the work."
+      },
+      {
+        "title": "Price Up Front",
+        "text": "Scope and cost agreed before I start."
+      },
+      {
+        "title": "Regular Updates",
+        "text": "See progress as it happens, not at the end."
+      },
+      {
+        "title": "Plain English",
+        "text": "Clear answers without the tech talk."
+      },
+      {
+        "title": "You Own It",
+        "text": "Your logins, content and code stay yours."
+      },
+      {
+        "title": "After Launch",
+        "text": "I’m still around when you need a change."
+      }
+    ]
+  },
+  "contact": {
+    "title": [
+      "LET’S WORK",
+      "TOGETHER"
+    ],
+    "text": "Tell me what you’re building or what needs fixing. I’ll reply with honest advice and next steps.",
+    "availability": "EMAIL ME ABOUT YOUR PROJECT",
+    "items": [
+      {
+        "icon": "mail",
+        "text": "shahdhruvil857@gmail.com",
+        "url": "mailto:shahdhruvil857@gmail.com"
+      },
+      {
+        "icon": "globe",
+        "text": "shahdhruvil857.github.io",
+        "url": "https://shahdhruvil857.github.io/"
+      },
+      {
+        "icon": "phone",
+        "text": "+91 85112 22219",
+        "url": "tel:+918511222219"
+      },
+      {
+        "icon": "pin",
+        "text": "Ahmedabad, Gujarat, India",
+        "url": ""
+      }
+    ],
+    "laptopHeadline": [
+      "YOUR IDEA,",
+      "BUILT",
+      "PROPERLY"
+    ],
+    "mugLetter": "D"
+  },
+  "footer": {
+    "text": "© {year} Dhruvil Shah. All Rights Reserved.",
+    "links": [
+      {
+        "text": "LinkedIn",
+        "url": "https://www.linkedin.com/in/shah-dhruvil-b44a33273/"
+      },
+      {
+        "text": "WhatsApp",
+        "url": "https://wa.me/918511222219?text=Hello%20Dhruvil!%20I%20came%20across%20your%20portfolio%20and%20I'd%20like%20to%20connect."
+      }
+    ]
+  },
+  "resume": {
+    "url": "resume.pdf",
+    "fileName": "Dhruvil-Shah-Resume.pdf",
+    "button": "VIEW RESUME",
+    "footerLabel": "Resume",
+    "title": "DHRUVIL SHAH — RESUME",
+    "downloadLabel": "DOWNLOAD RESUME",
+    "openLabel": "OPEN IN NEW TAB"
+  }
+}

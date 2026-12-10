@@ -98,7 +98,7 @@ h1 span{display:block}
 .trio{display:grid;grid-template-columns:calc(var(--u) * 285) calc(var(--u) * 288) 1fr;min-height:calc(var(--u) * 300);border-bottom:1px solid var(--line)}
 .trio > div{padding:calc(var(--u) * 20) calc(var(--u) * 22) calc(var(--u) * 14);min-width:0}
 .edu{border-right:1px solid var(--line)}
-.edu .label{margin:calc(var(--u) * 20) 0 calc(var(--u) * 10)}
+.edu .label{margin:calc(var(--u) * 13) 0 calc(var(--u) * 7)}
 .edu-item{display:flex;justify-content:space-between;gap:calc(var(--u) * 8);margin-bottom:calc(var(--u) * 9)}
 .edu-item h3{font-size:calc(var(--u) * 8.8);font-weight:600}
 .edu-item p{font-size:calc(var(--u) * 7.8);color:var(--grey)}
@@ -204,6 +204,42 @@ html:has(dialog[open]){overflow:hidden}
 footer button{transition:color .25s}
 footer button:hover{color:var(--red)}
 
+.photo.tint img{filter:sepia(.45) saturate(1.5) hue-rotate(-18deg) contrast(1.08)}
+/* ---------- SINGLE PROJECT PAGE ---------- */
+#app[hidden],#detail[hidden]{display:none}
+#detail{padding:0 calc(var(--u) * 23) calc(var(--u) * 30)}
+#detail > *{animation:in-up .7s cubic-bezier(.16,1,.3,1) both}
+#detail > :nth-child(2){animation-delay:.08s}
+#detail > :nth-child(3){animation-delay:.16s}
+#detail > :nth-child(n+4){animation-delay:.24s}
+.p-bar{display:flex;justify-content:space-between;align-items:center;height:calc(var(--u) * 51);border-bottom:1px solid var(--line);font-size:calc(var(--u) * 8.5);color:var(--grey)}
+.p-back{display:flex;align-items:center;gap:calc(var(--u) * 8);color:var(--white);font-weight:600}
+.p-back svg{rotate:180deg;color:var(--red);font-size:calc(var(--u) * 15)}
+.p-head{padding:calc(var(--u) * 28) 0 calc(var(--u) * 20)}
+.p-head h1{font-size:calc(var(--u) * 62);transform:none;white-space:normal;overflow-wrap:anywhere;outline:0}
+.p-sum{font-size:calc(var(--u) * 11.5);max-width:calc(var(--u) * 430);color:#cfc9c7;margin:calc(var(--u) * 8) 0 calc(var(--u) * 14)}
+.p-cover{aspect-ratio:16/8}
+.p-cover .ph b{font-size:calc(var(--u) * 60)}
+.p-facts{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.p-facts div{padding:calc(var(--u) * 14) calc(var(--u) * 10) calc(var(--u) * 14) 0}
+.p-facts dt{color:var(--red);font-size:calc(var(--u) * 7.4);font-weight:600;text-transform:uppercase}
+.p-facts dd{font-size:calc(var(--u) * 9)}
+.p-cols{display:grid;grid-template-columns:1.6fr 1fr;gap:calc(var(--u) * 30);padding-top:calc(var(--u) * 8)}
+.p-block{margin-top:calc(var(--u) * 18)}
+.p-block h2{margin-bottom:calc(var(--u) * 7)}
+.p-block p,.p-list li{font-size:calc(var(--u) * 9);line-height:1.75;color:#bdb7b5}
+.p-list{list-style:none}
+.p-list li{padding:calc(var(--u) * 5) 0 calc(var(--u) * 5) calc(var(--u) * 14);position:relative;border-bottom:1px solid rgba(255,255,255,.08)}
+.p-list li::before{content:"✦";position:absolute;left:0;color:var(--red)}
+.p-gallery{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u) * 12);margin-top:calc(var(--u) * 24)}
+.p-gallery img{width:100%;border:1px solid rgba(255,255,255,.12)}
+.p-cta{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-top:calc(var(--u) * 28);padding:calc(var(--u) * 20);background:linear-gradient(110deg,#6d0a10,#2b0305)}
+.p-cta .btn{background:var(--red)}
+.p-next{display:flex;align-items:center;gap:calc(var(--u) * 14);padding:calc(var(--u) * 18) 0;border-bottom:1px solid var(--line)}
+.p-next span{color:var(--grey);font-size:calc(var(--u) * 8)}
+.p-next b{font-family:var(--cond);font-weight:400;font-size:calc(var(--u) * 22);flex:1}
+.p-next:hover b{color:var(--red)}
+
 #loader{position:fixed;inset:0;display:none;place-content:center;gap:14px;text-align:center;background:var(--bg);z-index:20;padding:24px;font-size:15px}
 #loader input{font-size:14px;max-width:340px;margin:0 auto}
 
@@ -308,6 +344,11 @@ footer button:hover{color:var(--red)}
   .edu{border-right:0;border-bottom:1px solid var(--line)}
   .quote{min-height:380px}
   .why{grid-template-columns:1fr 1fr;gap:20px 0}
+  #detail{padding:0 20px 80px}
+  .p-head h1{font-size:15vw}
+  .p-cols,.p-gallery{grid-template-columns:1fr}
+  .p-facts{grid-template-columns:1fr 1fr}
+  .p-cover{aspect-ratio:4/3}
   .contact{height:auto;padding:30px 20px}
   .contact > *{position:relative;left:auto;top:auto;right:auto;bottom:auto}
   .pitch,.pitch p,.list{width:auto}
@@ -331,6 +372,7 @@ footer button:hover{color:var(--red)}
 
 <div class="progress" id="progress" aria-hidden="true"></div>
 <main class="page" id="app"></main>
+<main class="page" id="detail" hidden></main>
 <button class="totop" id="totop" aria-label="Back to top"></button>
 
 <dialog id="resume" aria-labelledby="cvTitle">
@@ -372,7 +414,7 @@ const ext = u => /^https?:/.test(u) ? ' target="_blank" rel="noopener"' : "";
 function card(p, i){
   const ph = `<div class="ph"><b>${esc(p.name)}</b><small>${esc(p.type)}</small></div>`;
   const img = p.image ? `<img src="${safeUrl(p.image)}" alt="${esc(p.name)} website preview" onerror="this.remove()">` : "";
-  return `<a class="card" href="${safeUrl(p.url)}"${ext(p.url)} ${i > 2 ? "hidden" : ""}>
+  return `<a class="card" href="#project/${encodeURIComponent(p.slug)}" ${i > 2 ? "hidden" : ""}>
     <div class="thumb">${ph}${img}</div>
     <div class="meta"><span class="num">${String(i + 1).padStart(2, "0")}</span>
     <div><h3>${esc(p.name)}</h3><p>${esc(p.type)}</p></div>${arrow}</div></a>`;
@@ -396,7 +438,7 @@ function extras(d){
 function render(d){
   const mail = (d.contact.items.find(x => x.url.startsWith("mailto:")) || {}).url || "#contact";
   const cv = d.resume || {};
-  const {topbar:t, hero:h, projects:pr, educationSkills:es, process:pc, quote:q, contact:c, footer:f} = d;
+  const {topbar:t, hero:h, projects:pr, skills:sk, process:pc, quote:q, contact:c, footer:f} = d;
   document.title = d.meta.title;
   document.querySelector('meta[name="description"]').content = d.meta.description;
   const root = document.documentElement.style;
@@ -429,17 +471,14 @@ function render(d){
   </header>
 
   <section class="projects reveal" id="projects">
-    <div class="head"><h2>${esc(pr.title)}</h2><button id="all" aria-expanded="false"><span>${esc(pr.viewAll)}</span>${arrow}</button></div>
+    <div class="head"><h2>${esc(pr.title)}</h2><button ${pr.items.length > 3 ? "" : "hidden"} id="all" aria-expanded="false"><span>${esc(pr.viewAll)}</span>${arrow}</button></div>
     <div class="cards" id="cards">${pr.items.map(card).join("")}</div>
   </section>
 
   <section class="trio reveal" id="skills">
     <div class="edu">
-      <h2>${esc(es.title)}</h2>
-      <p class="label">${esc(es.educationLabel)}</p>
-      ${es.education.map(e => `<div class="edu-item"><div><h3>${esc(e.degree)}</h3><p>${esc(e.school)}</p></div><time>${esc(e.years)}</time></div>`).join("")}
-      <p class="label skills">${esc(es.skillsLabel)}</p>
-      <ul class="chips">${es.skills.map(s => `<li>${esc(s)}</li>`).join("")}</ul>
+      <h2>${esc(sk.title)}</h2>
+      ${sk.groups.map(g => `<p class="label">${esc(g.name)}</p><ul class="chips">${g.items.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`).join("")}
     </div>
     <div class="process">
       <h2>${esc(pc.title)}</h2>
@@ -475,7 +514,7 @@ function render(d){
 
   document.getElementById("loader").style.display = "none";
   interactions(d);
-  loadWordPress(d);
+  setupRouter(d);
 }
 
 /* github.com/.../blob/... links are turned into direct file links */
@@ -545,31 +584,74 @@ function setupResume(cv){
 }
 const safeRaw = u => /^\s*(javascript|data|vbscript):/i.test(u) ? "#" : u;
 
+/* Black & white photos get a warm red-toned colour grade; all photos get a red side light. */
+function themeTone(px, W, H, cutout){
+  let spread = 0, count = 0;
+  for (let i = 0; i < px.length; i += 64){
+    if (px[i + 3] < 200) continue;
+    spread += Math.max(px[i], px[i+1], px[i+2]) - Math.min(px[i], px[i+1], px[i+2]); count++;
+  }
+  const mono = count && spread / count < 18;
+  const stops = [[0,8,4,5],[.2,44,17,18],[.42,112,58,50],[.64,181,119,99],[.82,226,178,155],[1,252,236,226]];
+  const grade = l => {
+    let s = 1; while (s < stops.length - 1 && l > stops[s][0]) s++;
+    const a = stops[s-1], b = stops[s], t = (l - a[0]) / (b[0] - a[0]);
+    return [a[1] + (b[1]-a[1])*t, a[2] + (b[2]-a[2])*t, a[3] + (b[3]-a[3])*t];
+  };
+  for (let y = 0; y < H; y++){
+    let left = 0, right = W - 1;
+    if (cutout){
+      while (left < W && px[(y*W+left)*4+3] < 40) left++;
+      while (right > left && px[(y*W+right)*4+3] < 40) right--;
+    }
+    const band = Math.max(1, (right - left) * .22);
+    for (let x = left; x <= right; x++){
+      const i = (y*W+x)*4;
+      let r = px[i], g = px[i+1], b = px[i+2];
+      if (mono) [r, g, b] = grade((.299*r + .587*g + .114*b) / 255);
+      const edge = Math.max(0, 1 - Math.min(x - left, right - x) / band) ** 2 * (cutout ? 1 : .6);
+      px[i] = r + (235 - r) * edge * .5;
+      px[i+1] = g * (1 - edge * .5);
+      px[i+2] = b * (1 - edge * .45);
+    }
+  }
+}
+
 /* ---------- hero photo: transparent cut-out is detected automatically ---------- */
 function setupPhoto(h){
   const box = document.querySelector(".photo"), img = box.querySelector("img");
   function detect(){
-    if (h.photoIsCutout === true) return box.classList.add("cutout");
-    if (h.photoIsCutout === false) return;
+    if (h.photoIsCutout === true) box.classList.add("cutout");
     try {
-      const c = document.createElement("canvas"); c.width = c.height = 40;
-      const x = c.getContext("2d"); x.drawImage(probe, 0, 0, 40, 40);
-      const a = x.getImageData(0, 0, 40, 40).data;
-      if ([0, 39, 1560].some(i => a[i * 4 + 3] < 20)) box.classList.add("cutout");
-    } catch { /* image host blocks pixel access: keep the soft-edge style */ }
+      const c = document.createElement("canvas"), k = Math.min(1, 1400 / Math.max(probe.naturalWidth, probe.naturalHeight));
+      c.width = Math.round(probe.naturalWidth * k); c.height = Math.round(probe.naturalHeight * k);
+      const x = c.getContext("2d", {willReadFrequently: true});
+      x.drawImage(probe, 0, 0, c.width, c.height);
+      const image = x.getImageData(0, 0, c.width, c.height);
+      const px = image.data, W = c.width, H = c.height;
+      const clear = (X, Y) => px[(Y * W + X) * 4 + 3] < 20;
+      const cutout = h.photoIsCutout === true || (h.photoIsCutout !== false && (clear(0, 0) || clear(W - 1, 0)));
+      if (cutout) box.classList.add("cutout");
+      if (h.photoTone === "original") return;
+      themeTone(px, W, H, cutout);
+      x.putImageData(image, 0, 0);
+      img.src = c.toDataURL("image/png");
+    } catch { if (h.photoTone !== "original") box.classList.add("tint"); /* host blocks pixel access */ }
   }
   let probe, triedFallback = false;
   function load(src, position){
     img.style.objectPosition = position;
     img.style.transformOrigin = position;
     img.src = src;
+    box.classList.remove("cutout", "tint");
     probe = new Image(); probe.crossOrigin = "anonymous"; probe.onload = detect; probe.src = src;
   }
-  img.onerror = () => {
-    if (!triedFallback && h.photoFallback){ triedFallback = true; load(direct(h.photoFallback), h.photoFallbackPosition || "center top"); }
-    else img.style.display = "none";
-  };
-  load(direct(h.photo), h.photoPosition || "center top");
+  const sources = [h.photo, h.photoFallback].filter(Boolean);
+  let n = 0;
+  if (!sources.length){ box.style.display = "none"; return; }
+  const next = () => load(direct(sources[n++]), h.photoPosition || "center top");
+  img.onerror = () => { if (n < sources.length) next(); else img.style.display = "none"; };
+  next();
 }
 
 /* ---------- animation engine ---------- */
@@ -579,7 +661,7 @@ if (MOTION) document.documentElement.classList.add("anim");
 /* [selector, animation type] */
 const ANIMATE = [
   [".head","up"], [".card","up"],
-  [".edu h2, .edu .label, .edu-item","left"], [".chips li","pop"],
+  [".edu h2, .edu .label","left"], [".chips li","pop"],
   [".process h2","up"], [".step","right"],
   [".quote","fade"], [".quote blockquote","up"], [".quote .sig","write"], [".quote .end","up"],
   [".about .lead","left"], [".about .lead + div","right"],
@@ -661,35 +743,57 @@ function interactions(d){
   setupPhoto(d.hero);
 }
 
-/* Pull thumbnails and links from the WordPress category. Falls back to content.json on any error. */
-async function loadWordPress(d){
-  const wp = d.projects.wordpress;
-  if (!wp || !wp.enabled) return;
-  try {
-    const api = wp.site.replace(/\/$/, "") + "/wp-json/wp/v2/";
-    const get = async path => { const r = await fetch(api + path); if (!r.ok) throw 0; return r.json(); };
-    const cats = await get("categories?slug=" + encodeURIComponent(wp.category));
-    if (!cats.length) return;
-    const posts = await get(`posts?categories=${cats[0].id}&per_page=100&_embed`);
-    if (!posts.length) return;
-    const text = html => new DOMParser().parseFromString(html, "text/html").body.textContent.trim();
-    const live = posts.map(p => ({
-      name: text(p.title.rendered), url: p.link,
-      image: p._embedded?.["wp:featuredmedia"]?.[0]?.source_url || "",
-      type: text(p.excerpt.rendered).split(/\s+/).slice(0, 5).join(" ") + "…"
-    }));
-    /* projects listed in content.json come first and keep their own text */
-    const merged = d.projects.items.map(item => {
-      const i = live.findIndex(l => l.name.toLowerCase().includes((item.match || item.name).toLowerCase()));
-      if (i < 0) return item;
-      const [l] = live.splice(i, 1);
-      return {...item, url: l.url, image: item.image || l.image};
-    }).concat(live);
-    const open = document.getElementById("all").getAttribute("aria-expanded") === "true";
-    document.getElementById("cards").innerHTML = merged.map(card).join("");
-    animate(document.getElementById("cards"));
-    if (open) document.querySelectorAll("#cards .card").forEach(el => el.hidden = false);
-  } catch { /* keep the content.json projects */ }
+/* ---------- single project page (same file, #project/slug) ---------- */
+let homeY = 0;
+function projectPage(d, p, i){
+  const t = d.projects.page, all = d.projects.items, next = all[(i + 1) % all.length];
+  const block = (title, body) => body ? `<section class="p-block"><h2>${esc(title)}</h2>${body}</section>` : "";
+  const para = v => v ? `<p>${esc(v)}</p>` : "";
+  const list = a => a && a.length ? `<ul class="p-list">${a.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
+  const shot = (src, alt) => src ? `<img src="${safeUrl(direct(src))}" alt="${esc(alt)}" onerror="this.remove()">` : "";
+  return `
+  <nav class="p-bar"><a href="#projects" class="p-back">${icon("arrow")}${esc(t.back)}</a><span>${String(i + 1).padStart(2, "0")} / ${String(all.length).padStart(2, "0")}</span></nav>
+  <header class="p-head">
+    <p class="label">${esc(p.type)}</p>
+    <h1 tabindex="-1">${esc(p.name)}</h1>
+    <p class="p-sum">${esc(p.summary)}</p>
+    ${p.liveUrl ? `<a class="btn" href="${safeUrl(p.liveUrl)}"${ext(p.liveUrl)}>${esc(t.live)}</a>` : ""}
+  </header>
+  <div class="p-cover thumb"><div class="ph"><b>${esc(p.name)}</b><small>${esc(p.type)}</small></div>${shot(p.image, p.name + " website")}</div>
+  <dl class="p-facts">${p.facts.map(f => `<div><dt>${esc(f[0])}</dt><dd>${esc(f[1])}</dd></div>`).join("")}</dl>
+  <div class="p-cols">
+    <div>${block(t.overview, para(p.overview))}${block(t.challenge, para(p.challenge))}${block(t.work, list(p.work))}</div>
+    <aside>${block(t.outcome, list(p.outcome))}${block(t.tech, p.tech && p.tech.length ? `<ul class="chips">${p.tech.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "")}</aside>
+  </div>
+  ${p.gallery && p.gallery.length ? `<div class="p-gallery">${p.gallery.map((g, n) => shot(g, p.name + " screen " + (n + 1))).join("")}</div>` : ""}
+  <div class="p-cta"><h2>${esc(t.ctaTitle)}</h2><a class="btn" href="#contact">${esc(t.ctaButton)}</a></div>
+  <a class="p-next" href="#project/${encodeURIComponent(next.slug)}"><span>${esc(t.next)}</span><b>${esc(next.name)}</b>${arrow}</a>`;
+}
+
+function setupRouter(d){
+  const app = document.getElementById("app"), page = document.getElementById("detail");
+  const jump = y => scrollTo({top: y, behavior: "instant"});
+  function route(){
+    const m = location.hash.match(/^#project\/(.+)$/);
+    const i = m ? d.projects.items.findIndex(p => encodeURIComponent(p.slug) === m[1]) : -1;
+    if (i >= 0){
+      if (!app.hidden) homeY = scrollY;
+      page.innerHTML = projectPage(d, d.projects.items[i], i);
+      app.hidden = true; page.hidden = false;
+      document.title = d.projects.items[i].name + " | " + d.meta.title;
+      jump(0);
+      page.querySelector("h1").focus({preventScroll: true});
+    } else if (app.hidden){
+      page.hidden = true; app.hidden = false;
+      document.title = d.meta.title;
+      const target = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+      if (location.hash === "#projects" && homeY) jump(homeY);
+      else if (target) target.scrollIntoView({behavior: "instant"});
+      else jump(homeY);
+    }
+  }
+  addEventListener("hashchange", route);
+  route();
 }
 
 function fail(message){
