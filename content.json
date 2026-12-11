@@ -273,6 +273,51 @@
         ]
       },
       {
+        "slug": "business-platform",
+        "name": "ALL-IN-ONE BUSINESS PLATFORM",
+        "type": "MY OWN PRODUCT · IN DEVELOPMENT",
+        "summary": "One platform for websites, online stores and business operations, with advanced custom building.",
+        "image": "platform.png",
+        "liveUrl": "",
+        "facts": [
+          [
+            "Industry",
+            "Business software"
+          ],
+          [
+            "My role",
+            "Founder & developer"
+          ],
+          [
+            "Type",
+            "Web platform"
+          ],
+          [
+            "Status",
+            "In development"
+          ]
+        ],
+        "overview": "I’m building my own platform that brings together what businesses usually get from WordPress, Shopify and Odoo: websites, online stores and day-to-day business tools in one place.",
+        "challenge": "Growing businesses often juggle separate systems that don’t fit the way they work. The goal is one platform that can be shaped around the business.",
+        "work": [
+          "Website building and content management",
+          "Online store features",
+          "Business management tools",
+          "Advanced custom building for needs that off-the-shelf software misses"
+        ],
+        "outcome": [
+          "In active development, with more features on the way"
+        ],
+        "tech": [],
+        "gallery": [],
+        "tags": [
+          "Custom Platform",
+          "CMS",
+          "E-commerce",
+          "ERP"
+        ]
+      },
+      {
         "slug": "gifted-key-counseling",
         "name": "GIFTED KEY COUNSELING",
         "type": "COUNSELING PRACTICE WEBSITE",
@@ -456,51 +501,6 @@
           "Website Development",
           "WordPress Website",
           "Youth Focused Branding"
-        ]
-      },
-      {
-        "slug": "business-platform",
-        "name": "ALL-IN-ONE BUSINESS PLATFORM",
-        "type": "MY OWN PRODUCT · IN DEVELOPMENT",
-        "summary": "One platform for websites, online stores and business operations, with advanced custom building.",
-        "image": "platform.png",
-        "liveUrl": "",
-        "facts": [
-          [
-            "Industry",
-            "Business software"
-          ],
-          [
-            "My role",
-            "Founder & developer"
-          ],
-          [
-            "Type",
-            "Web platform"
-          ],
-          [
-            "Status",
-            "In development"
-          ]
-        ],
-        "overview": "I’m building my own platform that brings together what businesses usually get from WordPress, Shopify and Odoo: websites, online stores and day-to-day business tools in one place.",
-        "challenge": "Growing businesses often juggle separate systems that don’t fit the way they work. The goal is one platform that can be shaped around the business.",
-        "work": [
-          "Website building and content management",
-          "Online store features",
-          "Business management tools",
-          "Advanced custom building for needs that off-the-shelf software misses"
-        ],
-        "outcome": [
-          "In active development, with more features on the way"
-        ],
-        "tech": [],
-        "gallery": [],
-        "tags": [
-          "Custom Platform",
-          "CMS",
-          "E-commerce",
-          "ERP"
         ]
       },
       {
