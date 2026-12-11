@@ -67,58 +67,12 @@
     },
     "items": [
       {
-        "slug": "belcecream",
-        "name": "BELCECREAM",
-        "type": "ICE CREAM BRAND WEBSITE",
-        "summary": "A bright, playful website for an ice cream brand that wants you hungry before you finish scrolling.",
-        "image": "belcecream.jpg",
-        "liveUrl": "",
-        "facts": [
-          [
-            "Industry",
-            "Food & dessert"
-          ],
-          [
-            "Platform",
-            "WordPress"
-          ],
-          [
-            "My role",
-            "Design & development"
-          ],
-          [
-            "Type",
-            "Brand website"
-          ]
-        ],
-        "overview": "Belcecream needed a site with the same personality as the product: colourful, light and easy to browse. The scoops are the star, so the layout gives them room.",
-        "challenge": "Show the flavours and the brand story clearly, and keep it just as good on a phone, where most food browsing happens.",
-        "work": [
-          "Designed the page layouts around large product photography",
-          "Built the site on WordPress so the team can edit it",
-          "Made every section work on mobile, tablet and desktop",
-          "Tidied images and code to keep pages loading quickly"
-        ],
-        "outcome": [
-          "A website that looks like the brand, not a stock template",
-          "Content they can update themselves",
-          "A clean experience on any screen"
-        ],
-        "tech": [
-          "WORDPRESS",
-          "PHP",
-          "HTML / CSS",
-          "JAVASCRIPT"
-        ],
-        "gallery": []
-      },
-      {
         "slug": "trusatva",
         "name": "TRUSATVA",
-        "type": "SHOPIFY STORE SUPPORT",
-        "summary": "Ongoing care for a Shopify store selling a 24-night sleep ritual.",
-        "image": "trusatva.jpg",
-        "liveUrl": "",
+        "type": "SHOPIFY MAINTENANCE & SUPPORT",
+        "summary": "Ongoing maintenance and support for the Trusatva Shopify store.",
+        "image": "https://gensture.com/wp-content/uploads/2026/06/Screenshot-2026-06-16-211249.png",
+        "liveUrl": "http://trusatva.com",
         "facts": [
           [
             "Industry",
@@ -137,33 +91,440 @@
             "Online store"
           ]
         ],
-        "overview": "Trusatva sells a guided night-time drink ritual online. I look after the store so the owners can spend their time on the product and customers.",
-        "challenge": "A live store can’t stay broken. Updates, fixes and small changes have to happen without getting in a shopper’s way.",
+        "overview": "Successfully managed and maintained the Shopify store for Trusatva, ensuring smooth website performance, timely updates, and an optimized user experience.",
+        "challenge": "Worked closely with stakeholders to implement changes, resolve technical issues, and maintain the store according to business requirements while meeting all project deadlines.",
         "work": [
-          "Handled routine updates and content changes",
-          "Fixed layout and theme issues as they came up",
-          "Kept an eye on speed and mobile behaviour",
-          "Made sure product and checkout pages kept working"
+          "Performed regular Shopify store maintenance and monitoring.",
+          "Implemented content, product, and collection updates on time.",
+          "Managed theme customizations and layout enhancements.",
+          "Fixed front-end and functionality issues to ensure seamless user experience.",
+          "Optimized website performance and responsiveness across devices.",
+          "Maintained store navigation, menus, and page structures.",
+          "Ensured proper functionality of apps, integrations, and third-party tools.",
+          "Conducted testing and quality assurance before deploying updates.",
+          "Provided ongoing technical support and issue resolution.",
+          "Delivered all assigned tasks within deadlines while maintaining high-quality standards."
         ],
         "outcome": [
-          "A store that stays up to date",
-          "One person to message when something needs changing",
-          "More time to run the business"
+          "Maintained website stability and uptime through proactive monitoring.",
+          "Delivered updates and modifications with 100% on-time completion.",
+          "Improved user experience through continuous optimization and bug fixes.",
+          "Ensured smooth store operations with minimal disruption to customers."
         ],
         "tech": [
           "SHOPIFY",
           "LIQUID",
-          "HTML / CSS",
-          "JAVASCRIPT"
+          "HTML5",
+          "CSS3",
+          "JAVASCRIPT",
+          "SHOPIFY ADMIN",
+          "THEME CUSTOMIZATION",
+          "APP INTEGRATION",
+          "PERFORMANCE OPTIMIZATION",
+          "RESPONSIVE DESIGN"
         ],
-        "gallery": []
+        "gallery": [],
+        "tags": [
+          "App Integration",
+          "Bug Fixing",
+          "E-commerce Management",
+          "E-commerce Website",
+          "Frontend Development",
+          "Liquid Development",
+          "Performance Optimization",
+          "Quality Assurance",
+          "Responsive Design",
+          "Shopify Customization",
+          "Shopify Development",
+          "Shopify Store",
+          "Store Maintenance",
+          "Store Monitoring",
+          "Store Optimization",
+          "Technical Support",
+          "Theme Customization",
+          "User Experience",
+          "Website Maintenance",
+          "Website Optimization"
+        ]
+      },
+      {
+        "slug": "cryptoclyx",
+        "name": "CRYPTOCLYX",
+        "type": "FANTASY GAMING WEBSITE",
+        "summary": "An immersive, fantasy-styled landing page for a gaming platform.",
+        "image": "https://gensture.com/wp-content/uploads/2026/06/Screenshot-2026-06-18-164613.png",
+        "liveUrl": "",
+        "facts": [
+          [
+            "Industry",
+            "Gaming"
+          ],
+          [
+            "My role",
+            "Web design"
+          ],
+          [
+            "Type",
+            "Website template"
+          ]
+        ],
+        "overview": "Cryptoclyx is a visually immersive gaming platform designed to captivate players from the very first interaction. The project combines a futuristic fantasy atmosphere with powerful visual storytelling, creating an engaging environment where users can explore, compete, and enjoy an exciting gaming adventure. The homepage features stunning character artwork, dynamic visual effects, bold typography, and an intuitive user journey that instantly communicates excitement and energy. Every section is crafted to keep players engaged while maintaining a seamless and enjoyable browsing experience.",
+        "challenge": "The design focuses on strong visual impact, clear navigation, and high user engagement. Interactive elements, eye-catching call-to-action sections, and a modern gaming aesthetic help create a memorable experience that resonates with both casual and dedicated gamers.",
+        "work": [
+          "Immersive fantasy-inspired visual design",
+          "Modern and engaging user experience",
+          "Interactive and player-focused interface",
+          "Strong branding and visual storytelling",
+          "Strategic call-to-action placement",
+          "High-impact landing page experience",
+          "Optimized user journey for engagement",
+          "Memorable and unique gaming identity"
+        ],
+        "outcome": [
+          "A visually stunning gaming experience designed to capture attention, engage players, and deliver a memorable digital adventure."
+        ],
+        "tech": [],
+        "gallery": [],
+        "tags": [
+          "Brand Identity",
+          "Character Showcase",
+          "Digital Adventure",
+          "Fantasy Gaming",
+          "Fantasy World",
+          "Futuristic Design",
+          "Gaming Brand",
+          "Gaming Interface",
+          "Gaming Platform",
+          "Gaming UI UX",
+          "Gaming Website",
+          "High Impact Design",
+          "Immersive Experience",
+          "Interactive Design",
+          "Interactive Experience",
+          "Landing Page Design",
+          "Modern Gaming Design",
+          "Player Engagement",
+          "User Experience",
+          "Visual Storytelling"
+        ]
+      },
+      {
+        "slug": "car-dealership",
+        "name": "CAR DEALERSHIP",
+        "type": "AUTOMOTIVE WEBSITE",
+        "summary": "A premium website for browsing vehicles and booking appointments.",
+        "image": "https://gensture.com/wp-content/uploads/2026/06/Screenshot-2026-06-18-170619.png",
+        "liveUrl": "",
+        "facts": [
+          [
+            "Industry",
+            "Automotive"
+          ],
+          [
+            "My role",
+            "Web design"
+          ],
+          [
+            "Type",
+            "Website template"
+          ]
+        ],
+        "overview": "This premium car dealership website was designed to create a seamless and engaging experience for customers looking to buy, sell, or explore vehicles online. The platform presents an extensive collection of vehicles through a clean, modern, and professional interface that builds trust and encourages customer interaction.",
+        "challenge": "Designed with both customer convenience and business growth in mind, the platform helps dealerships showcase their offerings professionally, generate qualified leads, and provide a smooth digital experience that strengthens customer confidence and drives conversions.",
+        "work": [
+          "The website combines elegant visuals with intuitive navigation, allowing visitors to effortlessly browse available inventory, compare options, and schedule appointments.",
+          "Strategic content placement and strong call-to-action elements help guide users through their vehicle purchasing journey while enhancing overall engagement.",
+          "Professional automotive-focused design",
+          "Luxury vehicle showcase experience",
+          "Easy inventory browsing and exploration",
+          "Appointment booking integration",
+          "Lead generation focused layout",
+          "Trust-building and credibility enhancement",
+          "Modern customer engagement journey",
+          "Conversion-oriented user experience"
+        ],
+        "outcome": [
+          "A premium automotive platform designed to connect customers with their dream vehicles while helping dealerships grow their business."
+        ],
+        "tech": [],
+        "gallery": [],
+        "tags": [
+          "Appointment Booking",
+          "Automotive Industry",
+          "Automotive Platform",
+          "Automotive Website",
+          "Business Growth",
+          "Car Dealership Website",
+          "Car Inventory Platform",
+          "Car Sales Website",
+          "Conversion Focused Design",
+          "Customer Engagement",
+          "Dealership Platform",
+          "Digital Showroom",
+          "Lead Generation",
+          "Luxury Vehicle Showcase",
+          "Online Vehicle Browsing",
+          "Professional Web Design",
+          "Trust Building",
+          "User Experience",
+          "Vehicle Comparison",
+          "Vehicle Showcase"
+        ]
+      },
+      {
+        "slug": "luxury-interior",
+        "name": "LUXURY INTERIOR",
+        "type": "INTERIOR & WALL DÉCOR WEBSITE",
+        "summary": "An elegant design for a luxury interior and wall décor brand.",
+        "image": "https://gensture.com/wp-content/uploads/2026/06/Screenshot-2026-06-18-200641.png",
+        "liveUrl": "",
+        "facts": [
+          [
+            "Industry",
+            "Interior design"
+          ],
+          [
+            "My role",
+            "Web design"
+          ],
+          [
+            "Type",
+            "Website template"
+          ]
+        ],
+        "overview": "This project showcases a premium and sophisticated web design created for a luxury interior and wall décor brand. The design focuses on delivering an elegant visual experience through refined typography, immersive imagery, and a carefully balanced layout that reflects the exclusivity of the brand. The homepage immediately captures attention with a striking hero section, creating a strong first impression and communicating a sense of luxury and craftsmanship.",
+        "challenge": "The overall user experience was designed to feel modern, polished, and engaging, allowing visitors to effortlessly explore the brand’s products and services. Thoughtful spacing, high-quality visuals, and a minimal aesthetic work together to highlight the beauty of the showcased interiors while maintaining a clean and professional appearance.",
+        "work": [
+          "Special attention was given to brand presentation, visual storytelling, and seamless navigation, ensuring that every section contributes to a cohesive and memorable browsing experience."
+        ],
+        "outcome": [
+          "The result is a visually appealing website that strengthens brand identity, builds credibility, and effectively showcases premium interior solutions to potential clients."
+        ],
+        "tech": [],
+        "gallery": [],
+        "tags": [
+          "Brand Identity",
+          "Craftsmanship Showcase",
+          "Elegant Website Design",
+          "High-End Branding",
+          "Immersive Design",
+          "Interior Design Website",
+          "Interior Showcase",
+          "Interior Solutions",
+          "Luxury Brand Website",
+          "Luxury Digital Experience",
+          "Luxury Interior Brand",
+          "Minimal Web Design",
+          "Modern Interior Website",
+          "Premium Brand Presentation",
+          "Premium Web Design",
+          "Product Showcase",
+          "Professional Website",
+          "Seamless Navigation",
+          "Visual Storytelling",
+          "Wall Decor Website"
+        ]
+      },
+      {
+        "slug": "belcecream",
+        "name": "BELCECREAM",
+        "type": "ICE CREAM BRAND WEBSITE",
+        "summary": "A bright, playful website design for an ice cream brand.",
+        "image": "https://gensture.com/wp-content/uploads/2026/06/Screenshot-2026-06-18-201639.png",
+        "liveUrl": "",
+        "facts": [
+          [
+            "Industry",
+            "Food & dessert"
+          ],
+          [
+            "My role",
+            "Web design"
+          ],
+          [
+            "Type",
+            "Website template"
+          ]
+        ],
+        "overview": "This project features a vibrant and engaging website design created for an ice cream brand focused on delivering a fun and memorable user experience. The design combines bold typography, playful visuals, and a bright color palette to reflect the brand's energetic personality while showcasing its delicious range of products.",
+        "challenge": "The homepage is designed to immediately capture attention through eye-catching imagery and clear messaging that highlights the brand’s passion for quality and flavor. Strategic content placement and intuitive navigation help visitors easily explore products, learn about the brand, and discover key information in an enjoyable and seamless way.",
+        "work": [
+          "Special attention was given to visual appeal, brand storytelling, and user engagement.",
+          "The clean layout, appealing product presentation, and interactive elements create an inviting digital experience that encourages visitors to connect with the brand and explore its offerings."
+        ],
+        "outcome": [
+          "The final design successfully balances creativity and usability while strengthening the brand's online presence."
+        ],
+        "tech": [],
+        "gallery": [],
+        "tags": [
+          "Brand Identity",
+          "Brand Website Design",
+          "Business Website",
+          "Consumer Brand Website",
+          "Conversion Focused Design",
+          "Creative Branding",
+          "Creative Web Design",
+          "Customer Experience",
+          "Digital Branding",
+          "E-commerce Design",
+          "Food Brand Website",
+          "Food Industry Website",
+          "Ice Cream Website",
+          "Interactive Website",
+          "Modern Website Design",
+          "Online Brand Presence",
+          "Playful Design",
+          "Premium Web Design",
+          "Product Presentation",
+          "Product Showcase Website",
+          "Responsive Website",
+          "UI UX Design",
+          "User Engagement",
+          "Vibrant Design",
+          "Visual Storytelling"
+        ]
+      },
+      {
+        "slug": "sample-template",
+        "name": "CONSULTING TEMPLATE",
+        "type": "CONSULTANT WEBSITE",
+        "summary": "A clean, credibility-focused design for consultants and coaches.",
+        "image": "https://gensture.com/wp-content/uploads/2026/06/Screenshot-2026-06-18-202014.png",
+        "liveUrl": "",
+        "facts": [
+          [
+            "Industry",
+            "Consulting"
+          ],
+          [
+            "Platform",
+            "Shopify"
+          ],
+          [
+            "My role",
+            "Web design"
+          ],
+          [
+            "Type",
+            "Website template"
+          ]
+        ],
+        "overview": "This project showcases a modern and professional website design created for a personal brand and consulting business. The design focuses on establishing credibility, highlighting expertise, and creating a strong connection between the consultant and potential clients. A clean layout, bold typography, and strategic content placement work together to communicate authority and professionalism from the very first interaction.",
+        "challenge": "The homepage is structured to clearly present key achievements, services, and value propositions while maintaining an engaging and easy-to-navigate user experience. Prominent call-to-action sections encourage visitors to take the next step, whether that involves scheduling a consultation, exploring case studies, or learning more about the consultant’s approach and success stories.",
+        "work": [
+          "Special attention was given to trust-building elements, visual hierarchy, and personal branding.",
+          "The combination of professional imagery, performance highlights, and streamlined navigation creates a polished digital presence that effectively supports lead generation and client engagement."
+        ],
+        "outcome": [
+          "The final design delivers a confident and results-driven online experience tailored for consultants, coaches, and professional service providers."
+        ],
+        "tech": [
+          "SHOPIFY"
+        ],
+        "gallery": [],
+        "tags": [
+          "Authority Branding",
+          "Business Consulting",
+          "Business Growth",
+          "Case Study Showcase",
+          "Client Engagement",
+          "Coaching Website",
+          "Consultant Portfolio",
+          "Consulting Website",
+          "Conversion Focused Design",
+          "Corporate Branding",
+          "Digital Presence",
+          "Lead Generation Website",
+          "Modern Website Design",
+          "Online Consultation",
+          "Personal Brand Website",
+          "Personal Branding",
+          "Premium Web Design",
+          "Professional Services",
+          "Professional Website",
+          "Responsive Website",
+          "Service Based Business",
+          "Strategic Web Design",
+          "Trust Building",
+          "UI UX Design",
+          "WordPress Website"
+        ]
+      },
+      {
+        "slug": "manish-electronics",
+        "name": "MANISH ELECTRONICS",
+        "type": "INDUSTRIAL SUPPLIES WEBSITE",
+        "summary": "A WordPress website for an electrical products and industrial supplies company.",
+        "image": "https://gensture.com/wp-content/uploads/2026/06/Screenshot-2026-06-18-211828.png",
+        "liveUrl": "",
+        "facts": [
+          [
+            "Industry",
+            "Electrical & industrial"
+          ],
+          [
+            "Platform",
+            "WordPress"
+          ],
+          [
+            "My role",
+            "Design & development"
+          ],
+          [
+            "Type",
+            "Business website"
+          ]
+        ],
+        "overview": "This project involved designing and developing a professional WordPress website for an electrical products and industrial supplies company.",
+        "challenge": "The primary objective was to create a strong online presence that effectively showcases the company's extensive product range, trusted industry partnerships, and years of business expertise.",
+        "work": [
+          "The website was structured to provide visitors with easy access to product catalogs, company information, and contact details through a clear and intuitive navigation experience.",
+          "A clean layout and organized content sections were implemented to ensure customers can quickly find the information they need while maintaining a professional and trustworthy brand image.",
+          "Built on WordPress, the website offers a scalable and user-friendly content management experience, allowing the business to manage product information, catalogs, and website content efficiently.",
+          "Special focus was placed on usability, brand presentation, and customer engagement to create a seamless browsing experience across the site."
+        ],
+        "outcome": [
+          "The final result is a modern and reliable business website that strengthens the company's digital presence, improves accessibility to its products and services, and supports long-term business growth within the electrical and industrial sector."
+        ],
+        "tech": [
+          "WORDPRESS"
+        ],
+        "gallery": [],
+        "tags": [
+          "B2B Website",
+          "Brand Presentation",
+          "Business Growth",
+          "Business Website",
+          "Catalog Management",
+          "CMS Website",
+          "Corporate Branding",
+          "Corporate Website",
+          "Custom WordPress Development",
+          "Customer Engagement",
+          "Digital Presence",
+          "Electrical Products Website",
+          "Industrial Business",
+          "Industrial Supplies Website",
+          "Industrial Website Design",
+          "Manufacturing Website",
+          "Modern Website Design",
+          "Product Catalog Website",
+          "Product Showcase",
+          "Professional Web Design",
+          "Responsive Website",
+          "Service Website",
+          "Usability Focused Design",
+          "Website Development",
+          "WordPress Website"
+        ]
       },
       {
         "slug": "kauffee",
         "name": "KAUFFEE",
         "type": "COFFEE BRAND WEBSITE",
-        "summary": "A bold, illustrated website for a coffee brand with plenty of attitude.",
-        "image": "kauffee.jpg",
+        "summary": "A bold, illustrated WordPress website for a modern coffee brand.",
+        "image": "https://gensture.com/wp-content/uploads/2026/06/Screenshot-2026-06-18-212650.png",
         "liveUrl": "",
         "facts": [
           [
@@ -183,26 +544,47 @@
             "Brand website"
           ]
         ],
-        "overview": "Kauffee didn’t want another beige coffee site. The design leans on hand-drawn artwork, chunky type and a voice that feels like the brand talking.",
-        "challenge": "Make something loud and memorable that is still simple to read and shop around.",
+        "overview": "This project involved designing and developing a bold and creative WordPress website for a modern coffee brand targeting a younger, trend-conscious audience. The website combines playful illustrations, vibrant color palettes, and expressive typography to create a unique digital experience that reflects the brand's energetic and Gen Z-inspired identity.",
+        "challenge": "The homepage was designed to immediately capture attention through engaging visuals, interactive layouts, and strong call-to-action sections that encourage visitors to explore products and connect with the brand. The unconventional design approach helps the business stand out while maintaining a smooth and enjoyable browsing experience.",
         "work": [
-          "Built a custom WordPress layout around the illustrations",
-          "Set up bold headings and clear calls to action",
-          "Adapted the artwork so it holds up on small screens",
-          "Checked performance and browser behaviour before launch"
+          "Built on WordPress, the website provides a flexible and easy-to-manage platform for showcasing products, promoting brand stories, and supporting future growth.",
+          "Special emphasis was placed on visual storytelling, user engagement, and creating a memorable brand personality that resonates with younger consumers."
         ],
         "outcome": [
-          "A look that is clearly theirs",
-          "Pages that are easy to edit",
-          "A site that works as well on phones as on desktop"
+          "The final result is a modern and visually distinctive coffee brand website that successfully blends creativity, functionality, and e-commerce-focused design principles.",
+          "The project demonstrates how a strong digital identity can help brands connect with their audience and create a lasting impression online."
         ],
         "tech": [
-          "WORDPRESS",
-          "PHP",
-          "HTML / CSS",
-          "JAVASCRIPT"
+          "WORDPRESS"
         ],
-        "gallery": []
+        "gallery": [],
+        "tags": [
+          "Brand Identity",
+          "Brand Website Design",
+          "Business Website",
+          "Coffee Brand Website",
+          "Conversion Focused Design",
+          "Creative Typography",
+          "Creative Web Design",
+          "Custom Website Design",
+          "Custom WordPress Development",
+          "Digital Branding",
+          "E-commerce Website",
+          "Gen Z Marketing",
+          "Interactive Website",
+          "Modern Branding",
+          "Modern Website Design",
+          "Online Brand Presence",
+          "Product Showcase Website",
+          "Responsive Website",
+          "UI UX Design",
+          "User Engagement",
+          "Vibrant Design",
+          "Visual Storytelling",
+          "Website Development",
+          "WordPress Website",
+          "Youth Focused Branding"
+        ]
       }
     ]
   },
