@@ -897,5 +897,34 @@
         "id": "contact"
       }
     ]
+  },
+  "connect": {
+    "title": "LET’S TALK",
+    "text": "Choose how you would like to connect.",
+    "email": "shahdhruvil857@gmail.com",
+    "whatsapp": "918511222219",
+    "gmailLabel": "No mail app? Open in Gmail",
+    "options": [
+      {
+        "type": "meeting",
+        "title": "Schedule a meeting",
+        "text": "A ready email opens. Just press Send.",
+        "subject": "Meeting request",
+        "message": "Hello Dhruvil,\n\nI would like to schedule a meeting to discuss my business. Please share a time that works for you.\n\nThank you."
+      },
+      {
+        "type": "email",
+        "title": "Send an email",
+        "text": "Tell us about your business or project.",
+        "subject": "Business enquiry",
+        "message": "Hello Dhruvil,\n\nI came across your website and would like to know how you can help my business.\n\nThank you."
+      },
+      {
+        "type": "whatsapp",
+        "title": "Chat on WhatsApp",
+        "text": "Message us directly.",
+        "message": "Hello Dhruvil! I would like to talk about growing my business."
+      }
+    ]
   }
 }
