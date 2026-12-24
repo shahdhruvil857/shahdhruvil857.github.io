@@ -209,6 +209,18 @@ footer button:hover{color:var(--red)}
 .p-next b{font-family:var(--cond);font-weight:400;font-size:calc(var(--u) * 22);flex:1}
 .p-next:hover b{color:var(--red)}
 
+#talk{width:min(440px,calc(100vw - 24px));height:fit-content;max-height:92vh;overflow:auto}
+.talk-body{padding:18px 20px 22px}
+.talk-body > p{color:var(--grey);font-size:14px;margin-bottom:14px}
+.talk-item{margin-top:10px}
+.talk-main{display:flex;align-items:center;gap:14px;padding:14px;border:1px solid rgba(255,255,255,.16);transition:border-color .25s,background .25s}
+.talk-main:hover{border-color:var(--red);background:rgba(211,17,27,.14)}
+.talk-main svg{color:var(--red);font-size:22px}
+.talk-main b{display:block;font-size:15px}
+.talk-main small{display:block;color:var(--grey);font-size:12px}
+.talk-alt{display:inline-block;margin-top:6px;font-size:12px;color:var(--grey);text-decoration:underline}
+.talk-alt:hover{color:var(--white)}
+
 #loader{position:fixed;inset:0;display:none;place-content:center;gap:14px;text-align:center;background:var(--bg);z-index:20;padding:24px;font-size:15px}
 #loader input{font-size:14px;max-width:340px;margin:0 auto}
 
@@ -332,6 +344,14 @@ footer button:hover{color:var(--red)}
 <main class="page" id="detail" hidden></main>
 <button class="totop" id="totop" aria-label="Back to top"></button>
 
+<dialog id="talk" aria-labelledby="talkTitle">
+  <header class="cv-top">
+    <h2 id="talkTitle"></h2>
+    <button class="cv-close" id="talkClose" aria-label="Close">✕</button>
+  </header>
+  <div class="talk-body" id="talkBody"></div>
+</dialog>
+
 <dialog id="resume" aria-labelledby="cvTitle">
   <div class="cv">
     <header class="cv-top">
@@ -360,6 +380,7 @@ const ICONS = {
   phone:'<path d="M5 3h4l2 5-2.5 2c1 2.500 3 4.500 5.500 5.500l2-2.500 5 2v4c0 1-1 2-2 2C10 21 3 14 3 5c0-1 1-2 2-2Z"/>',
   pin:'<path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12Z"/><circle cx="12" cy="9" r="2.500"/>',
   chart:'<path d="M4 4v16h16M8 16v-4M12 16V9M16 16V6"/>',
+  calendar:'<rect x="4" y="5" width="16" height="16" rx="1"/><path d="M4 10h16M9 3v4M15 3v4"/>',
   arrow:'<path d="M2 12h20M16 6l6 6-6 6"/>'
 };
 const icon = (n, c="") => `<svg class="i ${c}" viewBox="0 0 24 24" aria-hidden="true">${ICONS[n] || ICONS.code}</svg>`;
@@ -404,7 +425,7 @@ function render(d){
     <div class="top">
       <a href="#home"><b>${esc(n.brand)}</b><small>${esc(n.tagline)}</small></a>
       <nav aria-label="Main">${n.links.map(l => `<a href="#${esc(l.id)}">${esc(l.text)}</a>`).join("")}</nav>
-      <a class="btn" href="#contact">${esc(n.button)}</a>
+      <a data-talk class="btn" href="#contact">${esc(n.button)}</a>
     </div>
     <div class="big" aria-hidden="true"><svg viewBox="0 0 700 322" preserveAspectRatio="none">
       <defs><linearGradient id="redFade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="322">
@@ -415,7 +436,7 @@ function render(d){
       <p class="hello">${esc(h.hello)}</p>
       <h1>${lines(h.headline)}</h1>
       <p class="bio">${esc(h.bio)}</p>
-      <div class="actions"><a class="btn" href="#contact">${esc(h.primary)}</a><a class="btn" href="#projects">${esc(h.secondary)}</a></div>
+      <div class="actions"><a data-talk class="btn" href="#contact">${esc(h.primary)}</a><a class="btn" href="#projects">${esc(h.secondary)}</a></div>
     </div>
     <ul class="stats">${h.stats.map(s => `<li><strong data-count="${esc(s.value)}">${esc(s.value)}</strong><span>${esc(s.label)}</span></li>`).join("")}</ul>
   </header>
@@ -433,13 +454,13 @@ function render(d){
 
   ${extras(d)}
 
-  <section class="cta reveal"><p>${esc(q.text)}</p><a class="btn" href="#contact">${esc(q.button)}</a></section>
+  <section class="cta reveal"><p>${esc(q.text)}</p><a data-talk class="btn" href="#contact">${esc(q.button)}</a></section>
 
   <section class="contact reveal" id="contact">
     <div class="pitch">
       <h2><span>${esc(c.title[0])}</span><span>${esc(c.title[1] || "")}<span class="spark">✦</span></span></h2>
       <p>${esc(c.text)}</p>
-      <a class="avail" href="${safeUrl(mail)}"><span class="ring" style="color:inherit">${icon("arrow")}</span>${esc(c.availability)}</a>
+      <a data-talk class="avail" href="${safeUrl(mail)}"><span class="ring" style="color:inherit">${icon("arrow")}</span>${esc(c.availability)}</a>
     </div>
     <ul class="list">${c.items.map(x => {
       const inner = `<span class="ring">${icon(x.icon)}</span>${esc(x.text)}`;
@@ -459,6 +480,27 @@ function render(d){
 
 /* github.com/.../blob/... links are turned into direct file links */
 const direct = u => String(u || "").replace(/^https:\/\/github\.com\/([^/]+)\/([^/]+)\/(?:blob|raw)\/(.+?)(\?raw=true)?$/, "https://raw.githubusercontent.com/$1/$2/$3");
+
+/* ---------- "let's talk" popup ---------- */
+function setupTalk(c){
+  if (!c) return;
+  const dlg = document.getElementById("talk"), q = encodeURIComponent;
+  const crlf = s => q(String(s || "").replace(/\n/g, "\r\n"));
+  document.getElementById("talkTitle").textContent = c.title;
+  document.getElementById("talkBody").innerHTML = `<p>${esc(c.text)}</p>` + c.options.map(o => {
+    const wa = o.type === "whatsapp";
+    const url = wa ? `https://wa.me/${q(c.whatsapp)}?text=${q(o.message)}` : `mailto:${c.email}?subject=${q(o.subject)}&body=${crlf(o.message)}`;
+    const gmail = wa ? "" : `https://mail.google.com/mail/?view=cm&fs=1&to=${q(c.email)}&su=${q(o.subject)}&body=${crlf(o.message)}`;
+    return `<div class="talk-item"><a class="talk-main" href="${safeUrl(url)}"${ext(url)}>${icon(wa ? "phone" : o.type === "meeting" ? "calendar" : "mail")}<span><b>${esc(o.title)}</b><small>${esc(o.text)}</small></span></a>${gmail ? `<a class="talk-alt" href="${safeUrl(gmail)}"${ext(gmail)}>${esc(c.gmailLabel)}</a>` : ""}</div>`;
+  }).join("");
+  /* any [data-talk] button, including ones on project pages, opens the popup */
+  document.addEventListener("click", e => {
+    if (!e.target.closest("[data-talk]")) return;
+    e.preventDefault(); dlg.showModal();
+  });
+  document.getElementById("talkClose").onclick = () => dlg.close();
+  dlg.onclick = e => { if (e.target === dlg) dlg.close(); };
+}
 
 /* ---------- resume popup: view + download ---------- */
 const PDFJS = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/";
@@ -614,6 +656,7 @@ function interactions(d){
   }
 
   setupResume(d.resume);
+  setupTalk(d.connect);
   fitBigWord();
 }
 
@@ -640,7 +683,7 @@ function projectPage(d, p, i){
     <aside>${block(t.outcome, list(p.outcome))}${block(t.tech, p.tech && p.tech.length ? `<ul class="chips">${p.tech.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "")}</aside>
   </div>
   ${p.gallery && p.gallery.length ? `<div class="p-gallery">${p.gallery.map((g, n) => shot(g, p.name + " screen " + (n + 1))).join("")}</div>` : ""}
-  <div class="p-cta"><h2>${esc(t.ctaTitle)}</h2><a class="btn" href="#contact">${esc(t.ctaButton)}</a></div>
+  <div class="p-cta"><h2>${esc(t.ctaTitle)}</h2><a data-talk class="btn" href="#contact">${esc(t.ctaButton)}</a></div>
   <a class="p-next" href="#project/${encodeURIComponent(next.slug)}"><span>${esc(t.next)}</span><b>${esc(next.name)}</b>${arrow}</a>`;
 }
 
