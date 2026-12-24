@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Dhruvil Shah | Business Growth & Digital Agency",
-    "description": "Agency in Ahmedabad for business analysis, process improvement, websites, e-commerce, SEO and sales tools. Working with new and growing businesses worldwide."
+    "title": "Dhruvil Shah | Business Analysis, ERP, CRM & Digital Growth",
+    "description": "We grow businesses with business analysis, ERP, CRM, websites, e-commerce, SEO and sales tools. Based in Ahmedabad, working with clients worldwide."
   },
   "theme": {
     "red": "#d3111b",
@@ -10,12 +10,12 @@
   },
   "hero": {
     "bigWord": "GROWTH",
-    "hello": "Strategy meets execution",
+    "hello": "Analysis, systems and marketing",
     "headline": [
       "WE HELP BUSINESSES",
       "START AND GROW"
     ],
-    "bio": "We study your business, improve how it runs, and build the websites, stores and sales tools that bring it forward.",
+    "bio": "We are a growing company that helps businesses grow too. Our business analysis team studies how you work, then we set up ERP, CRM, websites, stores and sales tools around it.",
     "primary": "BOOK A CALL",
     "secondary": "SEE OUR WORK",
     "stats": [
@@ -710,24 +710,20 @@
   "about": {
     "show": true,
     "title": "ABOUT US",
-    "lead": "A website alone does not grow a business. A clear plan, good management and the right tools do.",
-    "text": "We are a business growth and digital agency based in Ahmedabad, led by Dhruvil Shah. We work with new and existing businesses: studying how they work, spotting gaps and planning practical improvements. Then we build what the plan needs, from websites and e-commerce stores to SEO, sales tools, dashboards and custom software."
+    "lead": "We are growing, and we help other businesses grow with analysis, the right systems and a clear plan.",
+    "text": "We are a growing business growth company based in Ahmedabad, led by Dhruvil Shah. Our work starts with business analysis: studying how you operate, spotting gaps and planning improvements. Then we build what the plan needs, including ERP, CRM, sales tools, dashboards, websites, e-commerce stores and SEO. As we grow, our aim is to help the businesses we work with grow too."
   },
   "services": {
     "show": true,
     "title": "OUR SERVICES",
     "items": [
       {
-        "title": "Business Analysis",
-        "text": "A proper study of your business, market and competitors to find gaps and opportunities."
+        "title": "New Business Support",
+        "text": "Planning and setup help to take a new business from idea to first customers."
       },
       {
         "title": "Management Improvement",
         "text": "Clearer processes, roles and tracking, so daily work runs with less confusion."
-      },
-      {
-        "title": "New Business Support",
-        "text": "Planning and setup help to take a new business from idea to first customers."
       },
       {
         "title": "Business Websites",
@@ -740,14 +736,6 @@
       {
         "title": "SEO & Speed",
         "text": "Faster pages and solid SEO to help the right customers find you."
-      },
-      {
-        "title": "Sales Tools",
-        "text": "Lead tracking, follow-ups and quotations organised in one place."
-      },
-      {
-        "title": "Custom Tools & Dashboards",
-        "text": "ERP, automation and Power BI reports shaped around your process."
       },
       {
         "title": "Care & Support",
@@ -873,12 +861,20 @@
   },
   "nav": {
     "brand": "DHRUVIL SHAH",
-    "tagline": "BUSINESS GROWTH AGENCY",
+    "tagline": "BUSINESS GROWTH COMPANY",
     "button": "START A PROJECT",
     "links": [
       {
+        "text": "Analysis",
+        "id": "analysis"
+      },
+      {
         "text": "Services",
         "id": "services"
+      },
+      {
+        "text": "Solutions",
+        "id": "solutions"
       },
       {
         "text": "Work",
@@ -924,6 +920,66 @@
         "title": "Chat on WhatsApp",
         "text": "Message us directly.",
         "message": "Hello Dhruvil! I would like to talk about growing my business."
+      }
+    ]
+  },
+  "analysis": {
+    "title": "BUSINESS ANALYSIS TEAM",
+    "lead": "Before we build anything, we study your business. Every solution starts from what we find.",
+    "items": [
+      {
+        "title": "Business Study",
+        "text": "How you sell, deliver and manage daily work today."
+      },
+      {
+        "title": "Market & Competitors",
+        "text": "Who your customers are and what others are offering."
+      },
+      {
+        "title": "Gap Analysis",
+        "text": "Where time, money and enquiries are being lost."
+      },
+      {
+        "title": "Growth Roadmap",
+        "text": "Clear priorities, the systems you need and the order to set them up."
+      }
+    ]
+  },
+  "solutions": {
+    "title": "BUSINESS SOLUTIONS",
+    "lead": "Everything your business needs to run and grow, planned together and built around your process.",
+    "items": [
+      {
+        "title": "ERP",
+        "text": "Purchases, stock, orders and operations in one system."
+      },
+      {
+        "title": "CRM",
+        "text": "Leads, customers and follow-ups in one place."
+      },
+      {
+        "title": "Sales Tools",
+        "text": "Quotations, pipeline and sales tracking."
+      },
+      {
+        "title": "Inventory",
+        "text": "Know what is in stock, what is moving and what to reorder."
+      },
+      {
+        "title": "Billing & Accounts",
+        "text": "Invoices, payments and outstanding dues."
+      },
+      {
+        "title": "HR & Team",
+        "text": "Attendance, tasks and staff records."
+      },
+      {
+        "title": "Dashboards",
+        "text": "Sales and operations numbers in clear Power BI reports."
+      },
+      {
+        "title": "Automation",
+        "text": "Repeat work and reminders handled automatically."
       }
     ]
   }
