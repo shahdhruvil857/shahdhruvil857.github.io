@@ -1,30 +1,23 @@
 {
   "meta": {
-    "title": "Dhruvil Shah | Business Growth, Websites & Sales Tools",
-    "description": "Business analysis, process improvement, websites, e-commerce, SEO and sales tools to help new and growing businesses. Based in Ahmedabad, working worldwide."
+    "title": "Dhruvil Shah | Business Growth & Digital Agency",
+    "description": "Agency in Ahmedabad for business analysis, process improvement, websites, e-commerce, SEO and sales tools. Working with new and growing businesses worldwide."
   },
   "theme": {
     "red": "#d3111b",
     "darkRed": "#5c070b",
     "background": "#070606"
   },
-  "topbar": {
-    "line1": "BUSINESS GROWTH PARTNER",
-    "line2": "STRATEGY · WEBSITES · SALES TOOLS",
-    "status": "TAKING NEW PROJECTS"
-  },
   "hero": {
     "bigWord": "GROWTH",
-    "hello": "Hello, I’m",
-    "firstName": "DHRUVIL",
-    "lastName": "SHAH",
-    "role": [
-      "BUSINESS GROWTH &",
-      "DIGITAL SOLUTIONS"
+    "hello": "Strategy meets execution",
+    "headline": [
+      "WE HELP BUSINESSES",
+      "START AND GROW"
     ],
-    "bio": "I study how your business works, find what is holding it back, and build the websites, stores and tools that help it grow.",
-    "location": "WORKING WITH CLIENTS WORLDWIDE",
-    "badge": "For new businesses starting out and running businesses ready to grow.",
+    "bio": "We study your business, improve how it runs, and build the websites, stores and sales tools that bring it forward.",
+    "primary": "BOOK A CALL",
+    "secondary": "SEE OUR WORK",
     "stats": [
       {
         "value": "2+",
@@ -38,31 +31,10 @@
         "value": "10",
         "label": "WORDPRESS TEMPLATES"
       }
-    ],
-    "panel": {
-      "title": "YOUR GROWTH PLAN",
-      "steps": [
-        {
-          "title": "ANALYSE",
-          "text": "Study your business and market"
-        },
-        {
-          "title": "IMPROVE",
-          "text": "Fix processes and management"
-        },
-        {
-          "title": "BUILD",
-          "text": "Website, store and sales tools"
-        },
-        {
-          "title": "GROW",
-          "text": "SEO, tracking and refinement"
-        }
-      ]
-    }
+    ]
   },
   "projects": {
-    "title": "SELECTED WORK",
+    "title": "OUR WORK",
     "viewAll": "VIEW ALL PROJECTS",
     "viewLess": "SHOW LESS",
     "page": {
@@ -70,7 +42,7 @@
       "live": "VISIT LIVE SITE",
       "overview": "ABOUT THE PROJECT",
       "challenge": "WHAT IT NEEDED",
-      "work": "WHAT I DID",
+      "work": "WHAT WE DID",
       "outcome": "WHAT THE CLIENT GOT",
       "tech": "BUILT WITH",
       "ctaTitle": "Need something like this?",
@@ -95,7 +67,7 @@
             "Shopify"
           ],
           [
-            "My role",
+            "Our role",
             "Built from scratch"
           ],
           [
@@ -107,7 +79,7 @@
             "In progress"
           ]
         ],
-        "overview": "One Tuesday is a made-in-India streetwear brand selling heavyweight tees, hoodies and pants, with every piece crediting the designer who drew it. I’m building its Shopify store from the ground up.",
+        "overview": "One Tuesday is a made-in-India streetwear brand selling heavyweight tees, hoodies and pants, with every piece crediting the designer who drew it. We’re building its Shopify store from the ground up.",
         "challenge": "A new clothing brand needs more than a product grid. The store has to tell the story, build excitement for each drop and make buying easy.",
         "work": [
           "Building the store from scratch on Shopify",
@@ -153,7 +125,7 @@
             "WordPress"
           ],
           [
-            "My role",
+            "Our role",
             "Design & development"
           ],
           [
@@ -201,7 +173,7 @@
             "Shopify"
           ],
           [
-            "My role",
+            "Our role",
             "Maintenance & support"
           ],
           [
@@ -209,7 +181,7 @@
             "Online store"
           ]
         ],
-        "overview": "Trusatva relies on its Shopify store to sell. I manage and maintain it so the site stays smooth, up to date and in line with what the business needs.",
+        "overview": "Trusatva relies on its Shopify store to sell. We manage and maintain it so the site stays smooth, up to date and in line with what the business needs.",
         "challenge": "Changes and fixes have to go out on time, without disturbing customers who are shopping.",
         "work": [
           "Performed regular Shopify store maintenance and monitoring.",
@@ -282,7 +254,7 @@
             "Shopify"
           ],
           [
-            "My role",
+            "Our role",
             "Web design"
           ],
           [
@@ -349,7 +321,7 @@
             "WordPress"
           ],
           [
-            "My role",
+            "Our role",
             "Design & development"
           ],
           [
@@ -419,7 +391,7 @@
             "WordPress"
           ],
           [
-            "My role",
+            "Our role",
             "Design & development"
           ],
           [
@@ -483,7 +455,7 @@
             "Gaming"
           ],
           [
-            "My role",
+            "Our role",
             "Web design"
           ],
           [
@@ -539,7 +511,7 @@
             "Automotive"
           ],
           [
-            "My role",
+            "Our role",
             "Web design"
           ],
           [
@@ -595,7 +567,7 @@
             "Interior design"
           ],
           [
-            "My role",
+            "Our role",
             "Web design"
           ],
           [
@@ -651,7 +623,7 @@
             "Food & dessert"
           ],
           [
-            "My role",
+            "Our role",
             "Web design"
           ],
           [
@@ -701,68 +673,8 @@
       }
     ]
   },
-  "skills": {
-    "title": "SKILLS & TOOLS",
-    "groups": [
-      {
-        "name": "BUSINESS STUDY & STRATEGY",
-        "items": [
-          "ANALYSIS",
-          "MARKET STUDY",
-          "COMPETITORS",
-          "PROCESSES",
-          "PLANNING",
-          "KPIs"
-        ]
-      },
-      {
-        "name": "WEBSITES & STORES",
-        "items": [
-          "WORDPRESS",
-          "SHOPIFY",
-          "WOOCOMMERCE",
-          "PRESTASHOP",
-          "BIGCOMMERCE"
-        ]
-      },
-      {
-        "name": "SALES, DATA & TOOLS",
-        "items": [
-          "SALES TOOLS",
-          "CUSTOM TOOLS",
-          "ERP",
-          "SRP",
-          "POWER BI",
-          "DASHBOARDS"
-        ]
-      },
-      {
-        "name": "MARKETING & AUTOMATION",
-        "items": [
-          "SEO",
-          "SPEED",
-          "AI TOOLS",
-          "N8N"
-        ]
-      },
-      {
-        "name": "DEVELOPMENT",
-        "items": [
-          "PHP",
-          "PYTHON",
-          "JAVASCRIPT",
-          "TYPESCRIPT",
-          "VUE.JS",
-          "ANGULAR",
-          "MYSQL",
-          "REST APIs",
-          "GIT"
-        ]
-      }
-    ]
-  },
   "process": {
-    "title": "HOW WE’LL GROW",
+    "title": "HOW WE WORK",
     "steps": [
       {
         "icon": "search",
@@ -772,7 +684,7 @@
       {
         "icon": "chart",
         "title": "ANALYSE",
-        "text": "I study your market, competitors and daily work."
+        "text": "We study your market, competitors and daily work."
       },
       {
         "icon": "bulb",
@@ -782,7 +694,7 @@
       {
         "icon": "code",
         "title": "BUILD",
-        "text": "I set up the website, store, tools or new process."
+        "text": "We set up the website, store, tools or new process."
       },
       {
         "icon": "send",
@@ -792,64 +704,18 @@
     ]
   },
   "quote": {
-    "text": "Growth starts with understanding the business, then building what it really needs.",
-    "signature": "Dhruvil",
-    "footer": "GOT A BUSINESS IDEA? LET’S GROW IT."
+    "text": "Growth starts with understanding your business, then building what it really needs.",
+    "button": "LET’S TALK"
   },
   "about": {
     "show": true,
-    "title": "ABOUT ME",
+    "title": "ABOUT US",
     "lead": "A website alone does not grow a business. A clear plan, good management and the right tools do.",
-    "text": "I’m Dhruvil, based in Ahmedabad. I help new and existing businesses by studying how they work, spotting gaps and planning practical improvements. Then I build what the plan needs: business websites, e-commerce stores, SEO, sales tools, dashboards and custom software. My background is in web development, so the advice turns into working solutions."
-  },
-  "experience": {
-    "show": true,
-    "title": "MY EXPERIENCE",
-    "items": [
-      {
-        "date": "JUL 2025 – PRESENT",
-        "company": "Freelance Web Developer",
-        "role": "Independent",
-        "points": [
-          "Delivered client projects including 10 custom WordPress templates, 2 Shopify maintenance projects, 2 Shopify sites built from scratch and 1 WordPress performance optimization.",
-          "Improved performance, responsiveness, SEO and UX with on-time delivery."
-        ]
-      },
-      {
-        "date": "JUL 2024 – JUN 2025",
-        "company": "Insignia Technolabs",
-        "role": "Web Developer",
-        "points": [
-          "Developed custom WordPress plugins and web solutions using PHP, Vue.js and JavaScript.",
-          "Built and customized BigCommerce and PrestaShop stores with third-party API integrations.",
-          "Optimized performance, resolved complex issues and collaborated across teams."
-        ]
-      },
-      {
-        "date": "DEC 2023 – JUN 2024",
-        "company": "Insignia Technolabs",
-        "role": "WordPress & E-commerce Developer Intern",
-        "points": [
-          "Developed and customized WordPress, Shopify and BigCommerce websites.",
-          "Implemented responsive UI enhancements, theme and plugin changes.",
-          "Worked with senior developers to deliver client projects."
-        ]
-      },
-      {
-        "date": "OCT 2023 – DEC 2023",
-        "company": "Radian Code & Connect",
-        "role": "Angular Developer Intern",
-        "points": [
-          "Developed responsive interfaces using Angular, TypeScript, HTML and CSS.",
-          "Integrated REST APIs and dynamic frontend functionality.",
-          "Debugged and optimized applications following Agile practices."
-        ]
-      }
-    ]
+    "text": "We are a business growth and digital agency based in Ahmedabad, led by Dhruvil Shah. We work with new and existing businesses: studying how they work, spotting gaps and planning practical improvements. Then we build what the plan needs, from websites and e-commerce stores to SEO, sales tools, dashboards and custom software."
   },
   "services": {
     "show": true,
-    "title": "HOW I CAN HELP YOUR BUSINESS",
+    "title": "OUR SERVICES",
     "items": [
       {
         "title": "Business Analysis",
@@ -891,19 +757,19 @@
   },
   "whyHire": {
     "show": true,
-    "title": "WHY WORK WITH ME",
+    "title": "WHY CHOOSE US",
     "items": [
       {
         "title": "Study First",
-        "text": "I understand the business before suggesting anything."
+        "text": "We understand the business before suggesting anything."
       },
       {
         "title": "One Partner",
-        "text": "Planning and building handled by the same person."
+        "text": "Planning and building handled in one place."
       },
       {
         "title": "Price Up Front",
-        "text": "Scope and cost agreed before I start."
+        "text": "Scope and cost agreed before we start."
       },
       {
         "title": "Plain English",
@@ -915,7 +781,7 @@
       },
       {
         "title": "Ongoing Help",
-        "text": "I’m still around as your business changes."
+        "text": "We stay with you as your business changes."
       }
     ]
   },
@@ -924,8 +790,8 @@
       "LET’S GROW",
       "TOGETHER"
     ],
-    "text": "Tell me about your business or idea. I’ll reply with honest advice and clear next steps.",
-    "availability": "EMAIL ME ABOUT YOUR BUSINESS",
+    "text": "Tell us about your business or idea. We’ll reply with honest advice and clear next steps.",
+    "availability": "EMAIL US ABOUT YOUR BUSINESS",
     "items": [
       {
         "icon": "mail",
@@ -964,12 +830,12 @@
       },
       {
         "text": "WhatsApp",
-        "url": "https://wa.me/918511222219?text=Hello%20Dhruvil!%20I%20would%20like%20to%20talk%20about%20growing%20my%20business."
+        "url": "https://wa.me/918511222219?text=Hello!%20I%20would%20like%20to%20talk%20about%20growing%20my%20business."
       }
     ]
   },
   "resume": {
-    "url": "resume.pdf",
+    "url": "",
     "fileName": "Dhruvil-Shah-Resume.pdf",
     "button": "VIEW RESUME",
     "footerLabel": "Resume",
@@ -979,7 +845,7 @@
   },
   "audience": {
     "show": true,
-    "title": "WHO I HELP",
+    "title": "WHO WE HELP",
     "items": [
       {
         "label": "STARTING OUT",
@@ -1002,6 +868,33 @@
           "Dashboards for sales and operations",
           "Improvements to your website, store and SEO"
         ]
+      }
+    ]
+  },
+  "nav": {
+    "brand": "DHRUVIL SHAH",
+    "tagline": "BUSINESS GROWTH AGENCY",
+    "button": "START A PROJECT",
+    "links": [
+      {
+        "text": "Services",
+        "id": "services"
+      },
+      {
+        "text": "Work",
+        "id": "projects"
+      },
+      {
+        "text": "Process",
+        "id": "process"
+      },
+      {
+        "text": "About",
+        "id": "about"
+      },
+      {
+        "text": "Contact",
+        "id": "contact"
       }
     ]
   }
