@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Dhruvil Shah | Freelance Web Developer",
-    "description": "Freelance web developer in Ahmedabad. WordPress and Shopify websites, custom tools, dashboards and SEO."
+    "title": "Dhruvil Shah | Business Growth, Websites & Sales Tools",
+    "description": "Business analysis, process improvement, websites, e-commerce, SEO and sales tools to help new and growing businesses. Based in Ahmedabad, working worldwide."
   },
   "theme": {
     "red": "#d3111b",
@@ -9,27 +9,22 @@
     "background": "#070606"
   },
   "topbar": {
-    "line1": "FREELANCE DEVELOPER",
-    "line2": "WEBSITES · STORES · TOOLS",
+    "line1": "BUSINESS GROWTH PARTNER",
+    "line2": "STRATEGY · WEBSITES · SALES TOOLS",
     "status": "TAKING NEW PROJECTS"
   },
   "hero": {
-    "bigWord": "PORTFOLIO",
+    "bigWord": "GROWTH",
     "hello": "Hello, I’m",
     "firstName": "DHRUVIL",
     "lastName": "SHAH",
     "role": [
-      "FREELANCE WEB",
-      "DEVELOPER"
+      "BUSINESS GROWTH &",
+      "DIGITAL SOLUTIONS"
     ],
-    "bio": "I build websites and online stores that win trust and bring enquiries, plus business tools that save you time. You work directly with me, from first call to launch.",
+    "bio": "I study how your business works, find what is holding it back, and build the websites, stores and tools that help it grow.",
     "location": "WORKING WITH CLIENTS WORLDWIDE",
-    "photo": "photo.png",
-    "photoAlt": "Dhruvil Shah",
-    "photoPosition": "center top",
-    "photoZoom": 1,
-    "photoIsCutout": "auto",
-    "badge": "Built around how your business actually works.",
+    "badge": "For new businesses starting out and running businesses ready to grow.",
     "stats": [
       {
         "value": "2+",
@@ -44,10 +39,27 @@
         "label": "WORDPRESS TEMPLATES"
       }
     ],
-    "photoMoveX": 0,
-    "photoMoveY": 0,
-    "photoFallback": "photo.jpg",
-    "photoTone": "auto"
+    "panel": {
+      "title": "YOUR GROWTH PLAN",
+      "steps": [
+        {
+          "title": "ANALYSE",
+          "text": "Study your business and market"
+        },
+        {
+          "title": "IMPROVE",
+          "text": "Fix processes and management"
+        },
+        {
+          "title": "BUILD",
+          "text": "Website, store and sales tools"
+        },
+        {
+          "title": "GROW",
+          "text": "SEO, tracking and refinement"
+        }
+      ]
+    }
   },
   "projects": {
     "title": "SELECTED WORK",
@@ -270,99 +282,6 @@
           "Trust Building",
           "UI UX Design",
           "WordPress Website"
-        ]
-      },
-      {
-        "slug": "business-platform",
-        "name": "ALL-IN-ONE BUSINESS PLATFORM",
-        "type": "MY OWN PRODUCT · IN DEVELOPMENT",
-        "summary": "One platform for websites, online stores and business operations, with advanced custom building.",
-        "image": "platform.png",
-        "liveUrl": "",
-        "facts": [
-          [
-            "Industry",
-            "Business software"
-          ],
-          [
-            "My role",
-            "Founder & developer"
-          ],
-          [
-            "Type",
-            "Web platform"
-          ],
-          [
-            "Status",
-            "In development"
-          ]
-        ],
-        "overview": "I’m building my own platform that brings together what businesses usually get from WordPress, Shopify and Odoo: websites, online stores and day-to-day business tools in one place.",
-        "challenge": "Growing businesses often juggle separate systems that don’t fit the way they work. The goal is one platform that can be shaped around the business.",
-        "work": [
-          "Website building and content management",
-          "Online store features",
-          "Business management tools",
-          "Advanced custom building for needs that off-the-shelf software misses"
-        ],
-        "outcome": [
-          "In active development, with more features on the way"
-        ],
-        "tech": [],
-        "gallery": [],
-        "tags": [
-          "Custom Platform",
-          "CMS",
-          "E-commerce",
-          "ERP"
-        ]
-      },
-      {
-        "slug": "gifted-key-counseling",
-        "name": "GIFTED KEY COUNSELING",
-        "type": "COUNSELING PRACTICE WEBSITE",
-        "summary": "A calm, clear WordPress website for a counseling and executive functioning coaching practice.",
-        "image": "gifted-key-counseling.png",
-        "liveUrl": "",
-        "facts": [
-          [
-            "Industry",
-            "Counseling & coaching"
-          ],
-          [
-            "Platform",
-            "WordPress"
-          ],
-          [
-            "My role",
-            "Design & development"
-          ],
-          [
-            "Type",
-            "Business website"
-          ]
-        ],
-        "overview": "Gifted Key Counseling offers strength-based executive functioning coaching for adults, children and teens, both in person and online.",
-        "challenge": "Visitors need to understand the services quickly, feel at ease and know how to get in touch.",
-        "work": [
-          "Built the website on WordPress",
-          "Clear navigation for Home, About, Services and Contact",
-          "Welcoming hero section with a direct Contact Us button",
-          "Client Portal button in the header for existing clients"
-        ],
-        "outcome": [
-          "A calm, professional presence that reflects the practice",
-          "A clear path for new enquiries and returning clients"
-        ],
-        "tech": [
-          "WORDPRESS"
-        ],
-        "gallery": [],
-        "tags": [
-          "WordPress",
-          "Counseling Website",
-          "Coaching",
-          "Business Website"
         ]
       },
       {
@@ -738,6 +657,17 @@
     "title": "SKILLS & TOOLS",
     "groups": [
       {
+        "name": "BUSINESS STUDY & STRATEGY",
+        "items": [
+          "ANALYSIS",
+          "MARKET STUDY",
+          "COMPETITORS",
+          "PROCESSES",
+          "PLANNING",
+          "KPIs"
+        ]
+      },
+      {
         "name": "WEBSITES & STORES",
         "items": [
           "WORDPRESS",
@@ -745,6 +675,26 @@
           "WOOCOMMERCE",
           "PRESTASHOP",
           "BIGCOMMERCE"
+        ]
+      },
+      {
+        "name": "SALES, DATA & TOOLS",
+        "items": [
+          "SALES TOOLS",
+          "CUSTOM TOOLS",
+          "ERP",
+          "SRP",
+          "POWER BI",
+          "DASHBOARDS"
+        ]
+      },
+      {
+        "name": "MARKETING & AUTOMATION",
+        "items": [
+          "SEO",
+          "SPEED",
+          "AI TOOLS",
+          "N8N"
         ]
       },
       {
@@ -760,72 +710,53 @@
           "REST APIs",
           "GIT"
         ]
-      },
-      {
-        "name": "BUSINESS TOOLS & DATA",
-        "items": [
-          "ERP",
-          "SRP",
-          "CUSTOM TOOLS",
-          "POWER BI",
-          "DASHBOARDS"
-        ]
-      },
-      {
-        "name": "GROWTH & AUTOMATION",
-        "items": [
-          "SEO",
-          "SPEED",
-          "AI TOOLS",
-          "N8N"
-        ]
       }
     ]
   },
   "process": {
-    "title": "HOW WE’LL WORK",
+    "title": "HOW WE’LL GROW",
     "steps": [
       {
         "icon": "search",
-        "title": "TALK",
-        "text": "You tell me what you need and what’s not working today."
+        "title": "UNDERSTAND",
+        "text": "We talk about your business, goals and problems."
+      },
+      {
+        "icon": "chart",
+        "title": "ANALYSE",
+        "text": "I study your market, competitors and daily work."
       },
       {
         "icon": "bulb",
         "title": "PLAN",
-        "text": "I send the scope, timeline and price before starting."
-      },
-      {
-        "icon": "pen",
-        "title": "DESIGN",
-        "text": "You see the layout and ask for changes early."
+        "text": "You get clear priorities, scope, timeline and price."
       },
       {
         "icon": "code",
         "title": "BUILD",
-        "text": "I develop it and share a link so you can follow along."
+        "text": "I set up the website, store, tools or new process."
       },
       {
         "icon": "send",
-        "title": "LAUNCH",
-        "text": "We test, go live, and I show you how to run it."
+        "title": "GROW",
+        "text": "We launch, track results and keep improving."
       }
     ]
   },
   "quote": {
-    "text": "A good website should earn its keep long after launch day.",
+    "text": "Growth starts with understanding the business, then building what it really needs.",
     "signature": "Dhruvil",
-    "footer": "GOT AN IDEA? LET’S MAKE IT SELL."
+    "footer": "GOT A BUSINESS IDEA? LET’S GROW IT."
   },
   "about": {
     "show": true,
     "title": "ABOUT ME",
-    "lead": "Your website should bring you enquiries and sales, not give you extra work.",
-    "text": "I’m Dhruvil, a freelance developer from Ahmedabad. I build Shopify stores from scratch and keep them running, create WordPress websites, plugins and templates, and customise PrestaShop and BigCommerce shops. When off-the-shelf software doesn’t fit, I build the tool or report you need."
+    "lead": "A website alone does not grow a business. A clear plan, good management and the right tools do.",
+    "text": "I’m Dhruvil, based in Ahmedabad. I help new and existing businesses by studying how they work, spotting gaps and planning practical improvements. Then I build what the plan needs: business websites, e-commerce stores, SEO, sales tools, dashboards and custom software. My background is in web development, so the advice turns into working solutions."
   },
   "experience": {
     "show": true,
-    "title": "WHERE I’VE WORKED",
+    "title": "MY EXPERIENCE",
     "items": [
       {
         "date": "JUL 2025 – PRESENT",
@@ -870,31 +801,43 @@
   },
   "services": {
     "show": true,
-    "title": "WHAT I CAN DO FOR YOU",
+    "title": "HOW I CAN HELP YOUR BUSINESS",
     "items": [
       {
+        "title": "Business Analysis",
+        "text": "A proper study of your business, market and competitors to find gaps and opportunities."
+      },
+      {
+        "title": "Management Improvement",
+        "text": "Clearer processes, roles and tracking, so daily work runs with less confusion."
+      },
+      {
+        "title": "New Business Support",
+        "text": "Planning and setup help to take a new business from idea to first customers."
+      },
+      {
         "title": "Business Websites",
-        "text": "WordPress sites that show why you’re worth choosing and make it easy to get in touch."
+        "text": "Professional websites that build trust and make it easy to enquire."
       },
       {
-        "title": "Online Stores",
-        "text": "Shopify and WooCommerce shops that look like your brand and make buying simple."
-      },
-      {
-        "title": "Custom Tools & ERP",
-        "text": "Replace messy spreadsheets and repeat work with tools made for your process."
-      },
-      {
-        "title": "Power BI Dashboards",
-        "text": "See your sales and operations numbers in one clear view and decide faster."
+        "title": "E-commerce Stores",
+        "text": "Shopify and WooCommerce stores that make buying simple."
       },
       {
         "title": "SEO & Speed",
-        "text": "Faster pages and solid on-page SEO to help customers find you."
+        "text": "Faster pages and solid SEO to help the right customers find you."
       },
       {
-        "title": "Care & Fixes",
-        "text": "Updates, backups, security and quick fixes, so your site keeps working after launch."
+        "title": "Sales Tools",
+        "text": "Lead tracking, follow-ups and quotations organised in one place."
+      },
+      {
+        "title": "Custom Tools & Dashboards",
+        "text": "ERP, automation and Power BI reports shaped around your process."
+      },
+      {
+        "title": "Care & Support",
+        "text": "Updates, fixes and improvements after launch."
       }
     ]
   },
@@ -903,38 +846,38 @@
     "title": "WHY WORK WITH ME",
     "items": [
       {
-        "title": "Direct Contact",
-        "text": "You speak to the person doing the work."
+        "title": "Study First",
+        "text": "I understand the business before suggesting anything."
+      },
+      {
+        "title": "One Partner",
+        "text": "Planning and building handled by the same person."
       },
       {
         "title": "Price Up Front",
         "text": "Scope and cost agreed before I start."
       },
       {
-        "title": "Regular Updates",
-        "text": "See progress as it happens, not at the end."
-      },
-      {
         "title": "Plain English",
-        "text": "Clear answers without the tech talk."
+        "text": "Clear advice without the tech talk."
       },
       {
         "title": "You Own It",
         "text": "Your logins, content and code stay yours."
       },
       {
-        "title": "After Launch",
-        "text": "I’m still around when you need a change."
+        "title": "Ongoing Help",
+        "text": "I’m still around as your business changes."
       }
     ]
   },
   "contact": {
     "title": [
-      "LET’S WORK",
+      "LET’S GROW",
       "TOGETHER"
     ],
-    "text": "Tell me what you want to build or fix. I’ll reply with honest advice, a clear plan and next steps.",
-    "availability": "EMAIL ME ABOUT YOUR PROJECT",
+    "text": "Tell me about your business or idea. I’ll reply with honest advice and clear next steps.",
+    "availability": "EMAIL ME ABOUT YOUR BUSINESS",
     "items": [
       {
         "icon": "mail",
@@ -958,9 +901,9 @@
       }
     ],
     "laptopHeadline": [
-      "YOUR IDEA,",
-      "BUILT",
-      "PROPERLY"
+      "YOUR BUSINESS,",
+      "READY TO",
+      "GROW"
     ],
     "mugLetter": "D"
   },
@@ -973,7 +916,7 @@
       },
       {
         "text": "WhatsApp",
-        "url": "https://wa.me/918511222219?text=Hello%20Dhruvil!%20I%20came%20across%20your%20portfolio%20and%20I'd%20like%20to%20connect."
+        "url": "https://wa.me/918511222219?text=Hello%20Dhruvil!%20I%20would%20like%20to%20talk%20about%20growing%20my%20business."
       }
     ]
   },
@@ -985,5 +928,33 @@
     "title": "DHRUVIL SHAH — RESUME",
     "downloadLabel": "DOWNLOAD RESUME",
     "openLabel": "OPEN IN NEW TAB"
+  },
+  "audience": {
+    "show": true,
+    "title": "WHO I HELP",
+    "items": [
+      {
+        "label": "STARTING OUT",
+        "title": "New Businesses",
+        "text": "Turn your idea into a business that is ready to sell.",
+        "points": [
+          "Study of your market, customers and competitors",
+          "A practical launch plan and priorities",
+          "Website or online store from the start",
+          "Simple tools to track enquiries and sales"
+        ]
+      },
+      {
+        "label": "READY TO GROW",
+        "title": "Running Businesses",
+        "text": "Remove what is slowing you down and sell more smoothly.",
+        "points": [
+          "Review of current processes and management",
+          "Better follow-up of leads and customers",
+          "Dashboards for sales and operations",
+          "Improvements to your website, store and SEO"
+        ]
+      }
+    ]
   }
 }
