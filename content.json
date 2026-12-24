@@ -84,7 +84,7 @@
         "type": "SHOPIFY CLOTHING STORE",
         "summary": "An Indian streetwear brand’s Shopify store, built from scratch around weekly Tuesday drops.",
         "image": "one-tuesday.png",
-        "liveUrl": "https://0q2yhk-we.myshopify.com/",
+        "liveUrl": "https://onetuesday.in/",
         "facts": [
           [
             "Industry",
@@ -134,6 +134,54 @@
           "Streetwear",
           "E-commerce Website",
           "Custom Theme"
+        ]
+      },
+      {
+        "slug": "the-house-of-lily",
+        "name": "THE HOUSE OF LILY",
+        "type": "FASHION HOUSE WEBSITE",
+        "summary": "A WordPress website for an Ahmedabad fashion house that turns student designs into clothing and credits every designer.",
+        "image": "house-of-lily.png",
+        "liveUrl": "https://thehouseoflily.in/",
+        "facts": [
+          [
+            "Industry",
+            "Fashion & apparel"
+          ],
+          [
+            "Platform",
+            "WordPress"
+          ],
+          [
+            "My role",
+            "Design & development"
+          ],
+          [
+            "Type",
+            "Brand website"
+          ]
+        ],
+        "overview": "The House of Lily is a fashion house in Ahmedabad that turns designs by Indian design students into clothing, with the designer’s name on the label. ONE TUESDAY is its first label.",
+        "challenge": "The site has to tell the brand’s story, invite students to apply as designers and lead shoppers to the ONE TUESDAY store.",
+        "work": [
+          "Website on WordPress with a custom site plugin",
+          "Brand story, craft and journal sections",
+          "Designer application, name sign-up and idea forms",
+          "Drop countdown and product showcase linked to the ONE TUESDAY store"
+        ],
+        "outcome": [
+          "A home for the brand’s story and its labels",
+          "A clear path for designers to apply",
+          "A direct link from the brand to its online store"
+        ],
+        "tech": [
+          "WORDPRESS"
+        ],
+        "gallery": [],
+        "tags": [
+          "WordPress",
+          "Fashion Brand",
+          "Brand Website"
         ]
       },
       {
