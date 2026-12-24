@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dhruvil Shah | Business Growth &amp; Digital Agency</title>
-<meta name="description" content="Agency in Ahmedabad for business analysis, process improvement, websites, e-commerce, SEO and sales tools. Working with new and growing businesses worldwide.">
+<title>Dhruvil Shah | Business Analysis, ERP, CRM &amp; Digital Growth</title>
+<meta name="description" content="We grow businesses with business analysis, ERP, CRM, websites, e-commerce, SEO and sales tools. Based in Ahmedabad, working with clients worldwide.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
@@ -111,6 +111,9 @@ h1 span + span{color:var(--red)}
 .box ul{margin:calc(var(--u) * 7) 0 0 calc(var(--u) * 10)}
 .box li::marker{color:var(--red)}
 .serv{grid-template-columns:repeat(3,1fr)}
+.four{grid-template-columns:repeat(4,1fr)}
+.lead-line{font-size:calc(var(--u) * 10);color:#bdb7b5;margin-top:calc(var(--u) * 10)}
+.box .n{font-family:var(--cond);font-weight:400;color:var(--red);font-size:calc(var(--u) * 16)}
 .why{grid-template-columns:repeat(6,1fr);gap:0}
 .why li{padding:0 calc(var(--u) * 9);border-left:1px solid var(--line)}
 .why b{font-family:var(--cond);font-weight:400;color:var(--red);font-size:calc(var(--u) * 16)}
@@ -308,7 +311,7 @@ footer button:hover{color:var(--red)}
   .stats span{text-align:center;font-size:9px}
   .projects,.extra{padding:30px 20px}
   .head{flex-wrap:wrap}
-  .cards,.exp,.about,.serv{grid-template-columns:1fr}
+  .cards,.exp,.about,.serv,.four{grid-template-columns:1fr}
   .cards{gap:26px}
   .why{grid-template-columns:1fr 1fr;gap:20px 0}
   .steps{grid-template-columns:1fr;gap:24px}
@@ -400,6 +403,7 @@ function card(p, i){
 }
 
 const block = (id, title, body) => `<section class="extra reveal" id="${id}"><div class="head"><h2>${esc(title)}</h2></div>${body}</section>`;
+const suite = (id, s) => s ? block(id, s.title, `<p class="lead-line">${esc(s.lead)}</p><div class="grid four">${s.items.map((x, i) => `<article class="box"><b class="n">${String(i + 1).padStart(2, "0")}</b><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></article>`).join("")}</div>`) : "";
 function extras(d){
   let out = "";
   if (d.whyHire.show) out += block("why", d.whyHire.title,
@@ -441,7 +445,11 @@ function render(d){
     <ul class="stats">${h.stats.map(s => `<li><strong data-count="${esc(s.value)}">${esc(s.value)}</strong><span>${esc(s.label)}</span></li>`).join("")}</ul>
   </header>
 
+  ${suite("analysis", d.analysis)}
+
   ${sv.show ? block("services", sv.title, `<div class="grid serv">${sv.items.map(x => `<article class="box"><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></article>`).join("")}</div>`) : ""}
+
+  ${suite("solutions", d.solutions)}
 
   <section class="projects reveal" id="projects">
     <div class="head"><h2>${esc(pr.title)}</h2><button ${pr.items.length > 3 ? "" : "hidden"} id="all" aria-expanded="false"><span>${esc(pr.viewAll)}</span>${arrow}</button></div>
